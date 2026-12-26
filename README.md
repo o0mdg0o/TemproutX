@@ -1,0 +1,116 @@
+<p align="center"><img src="docs/media/banner.jpg" alt="TemproutX: two players, one trench, no taste whatsoever" width="100%"></p>
+
+<h3 align="center">A neon tube shooter for two, built for very wide screens and very loud speakers.</h3>
+
+<p align="center">
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (152 MB, version 1.20.0)
+  &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
+  &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
+</p>
+
+<p align="center"><a href="docs/media/trailer.mp4"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
+
+MDG flies the orange ray. LAK flies the cyan-green squid. Both of you share the rim of a glowing trench and shoot everything that climbs out of it, in time with dark rave and German industrial.
+
+It starts like Tempest 2000. Then a capsule turns your guns into rubber ducks, a toaster offers you crumbs you cannot refuse, and your mother-in-law shows up to criticize your shooting.
+
+## Twelve zones, then no end
+
+<img src="docs/media/zones.jpg" alt="Wreck Bay, Neon City, The Vents, Whalebone, The Storm and Club Abyss" width="100%">
+
+<img src="docs/media/zones-2.jpg" alt="Cold Leftovers, Lucky Casino, The Open Plan, The Toy Box, The Laundromat and The Mainframe" width="100%">
+
+There are 72 hand-made levels, from a shipwreck to the inside of your fridge. After that, the game keeps building new ones for as long as you last. The trench changes shape, unrolls or breaks in two while you play. Sometimes it is a duck.
+
+<img src="docs/media/daft-shapes.jpg" alt="Trenches shaped like a duck, a fish, a banana, a mustache, a bone, a cat, underpants, a whale, a sofa, a mushroom, Nessie and a bathtub" width="100%">
+
+Between levels you fall straight into the next one, never the same way twice. Every zone has its own door.
+
+<img src="docs/media/doors.jpg" alt="The twelve doors between the zones, from a brass porthole to a floppy disk shutter" width="100%">
+
+## Supers: far too much, on demand
+
+Kills fill a gold ring in your corner. Once it is full, it drops a gold six-sided capsule under a pillar of light. Catch it and keep it for the right moment: one button sets it off, once. Another button throws it away and gives back a quarter of the ring.
+
+<img src="docs/media/supers.jpg" alt="Wub cannon, orbital disco ball, giant jackhammer, chainsaw, rain of washing machines and kaiju mode" width="100%">
+
+If you both fire the same super at once, it becomes a double.
+
+## Everything breaks, and somebody is counting
+
+Floors shatter and grow back. Scenery explodes. At the end of each level you get the bill.
+
+<img src="docs/media/newcomers.jpg" alt="A boulder, disco balls, dolls inside dolls, a bus, sardines and a thief" width="100%">
+
+The new neighbors include a boulder that flattens its friends, a bus with twelve passengers, sardines by the sixty, and a thief who runs off with your capsule. Shoot him to get it back.
+
+## Some capsules help. Some are traps
+
+<img src="docs/media/capsules-in-action.jpg" alt="Rubber ducks, giant burger, wasabi, conga line, mega merge and nuke" width="100%">
+
+There are 22 capsules. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
+
+<img src="docs/media/traps.jpg" alt="Dumb mode, potatoes, upside down, 1984, the diet, the mother-in-law, ads and the elastic" width="100%">
+
+## Bosses with problems
+
+<img src="docs/media/bosses.jpg" alt="Six zone bosses" width="100%">
+
+<img src="docs/media/bosses-2.jpg" alt="Madame Brie, Lucky Lou, Sandra 3000, Jack, Big Bertha and Floppy Phil" width="100%">
+
+<img src="docs/media/guests.jpg" alt="The nine guest bosses, from Sir Quacksalot to Gnomeageddon" width="100%">
+
+A wheel picks one absurd rule before every fight: ducks only, a boss in love, a boss on sale, or one that is far too big.
+
+## Fourteen small games
+
+<img src="docs/media/small-games-1.jpg" alt="Hot bomb, Fishball, Town planning, Whack-a-boss, Sumo, Industrial karaoke, Duck curling and Pizza for two" width="100%">
+
+One comes up in every zone. **Party** in the menu plays all fourteen in a row.
+
+## Ten arcade cabinets
+
+<img src="docs/media/arcade.jpg" alt="Breakfast Invaders, Pearl Rush, Chonk's Tower, Late for Work, Conga Caterpillar, Space Potatoes, Save the Goldfish, Soft Landing, Flap Off and Toilet Paper Riders" width="100%">
+
+The early eighties, replayed by our own cast. One cabinet per zone, or all ten in a row with **Arcade** in the menu.
+
+## Ways to play
+
+| Mode | What it is |
+| --- | --- |
+| **Co-op** | One giant trench, shared lives |
+| **Duel** | One trench each, best of three. Your sonar throws your creatures at your rival |
+| **Rave, no stops** | One endless level that only gets faster |
+| **Party** | All fourteen small games in a row |
+| **Arcade** | All ten cabinets in a row |
+| **Daily dive** | The same dive for everybody that day, one scored try |
+
+Play side by side on one keyboard or with two Xbox controllers, or online from one computer to the other. One of you reads out a six-character code, the other types it. There is no game server and no account. The computer can also fly either ship.
+
+## Install
+
+1. [Download TemproutX.exe](https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe). It is a single file for 64-bit Windows 10 or 11, with nothing to install.
+2. Run it. The game is not signed, so Windows may show a blue warning. Choose **More info**, then **Run anyway**.
+3. To play online, both of you need the same version. Open **Play online**, press **Create a game** and read out the code. Your friend types it and presses **Join**.
+
+## Controls
+
+Your gun fires by itself. You move, dodge and pick the moment.
+
+| Action | MDG keyboard | LAK keyboard | Xbox controller |
+| --- | --- | --- | --- |
+| Move | A, D | Left, Right | Stick or D-pad |
+| Dive | W | Up | Y or LT |
+| Leap back | S | Down | B |
+| Shot on the beat, small-game action | Space | . (period) | A |
+| Sonar | E | Enter | X or RT |
+| Nuke | R | Right Shift | LB |
+| Set off your super | F | End, or the key next to Enter | RB |
+| Throw the super away | G | Delete or Backspace | View |
+| Taunt | T | Right Ctrl | Right stick click |
+
+No sound with a Bluetooth headset while you are on a call? Press F4 until you hear the game. The [field guide](GUIDE.md) explains why, and covers every capsule, trap, boss, power, shop item and small game.
+
+---
+
+<sub>TemproutX is a fan-made homage to Tempest 2000. It uses no code, graphics or sound from it and is not affiliated with its owners. The game flashes a lot, so take care if you are sensitive to flashing lights.</sub>
