@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for very wide screens and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (152 MB, version 1.20.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (152 MB, version 1.20.1)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>

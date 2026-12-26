@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.20.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.20.1.
 
 A zone is six levels: ordinary levels, a ridiculous guest boss in the third and the zone boss in the sixth. After twelve zones and 72 hand-made levels, the game builds new ones for as long as you last.
 
