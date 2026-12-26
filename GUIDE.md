@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.21.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.22.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -84,9 +84,9 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 ## Capsules
 
-There are 30 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound.
+There are 41 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound.
 
-![The 30 capsules with their names and colors](docs/media/caps.jpg)
+![The 41 capsules with their names and colors](docs/media/caps.jpg)
 
 ### Weapons and help
 
@@ -131,6 +131,26 @@ There are 30 capsules. They drop from kills, drift towards the rim and work as s
 The dirty trick is one of four: soap on the lane, a duck glued to the gun, left and right swapped, or hiccups.
 
 ![Six capsules in action: rubber ducks, giant burger, wasabi, conga line, mega merge and nuke](docs/media/capsules-in-action.jpg)
+
+### The farm, and other things that fly
+
+![Goats, cows, a chicken and her chick, a piano, a cat, a pig, a toilet, a gnome, a baguette, a telephone and a sausage dog](docs/media/silly.jpg)
+
+Each of these makes a small noise when it leaves and a very big one when it lands. No two goats sound alike.
+
+| Capsule | What it does | Lasts |
+| --- | --- | --- |
+| Goat missiles | Goats with a rocket on their back find their own targets, and the blast takes the neighbors | 11 s |
+| Raining cows | A cow lands on whoever is nearest to you, and flattens the lanes around | 10 s |
+| Chicken launcher | The chicken bursts into four chicks, and each one hunts | 11 s |
+| Piano delivery | A grand piano rolls down three lanes, plays a note per creature and crashes at the bottom | 10 s |
+| Catapult | The cat bounces from one creature to the next, up to six in a row | 11 s |
+| Boomerang pig | Rolls to the bottom through everybody, then comes back through the rest | 11 s |
+| Flying toilets | The flush pulls everybody nearby into one spot, then blows it up | 10 s |
+| Angry gnomes | Climbs onto a creature, ticks for a second and takes the whole crowd with him | 11 s |
+| Baguette fan | Three spinning baguettes at a time, three bites each | 9 s |
+| Wrong number | The phone rings. Everybody nearby stops to answer, and one bullet is enough | 11 s |
+| Sausage dog | Runs down the lane through everything, and grows with every snack | 11 s |
 
 ## Traps
 

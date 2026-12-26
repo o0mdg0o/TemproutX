@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for very wide screens and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (183 MB, version 1.21.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (184 MB, version 1.22.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -52,7 +52,9 @@ The new neighbors include a boulder that flattens its friends, a bus with twelve
 
 <img src="docs/media/capsules-in-action.jpg" alt="Rubber ducks, giant burger, wasabi, conga line, mega merge and nuke" width="100%">
 
-There are 30 capsules. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
+<img src="docs/media/silly.jpg" alt="Goat missiles, raining cows, chickens, a piano, a cat, a pig, a toilet, a gnome, a baguette, a telephone and a sausage dog" width="100%">
+
+There are 41 capsules, including goats that bleat when they leave and scream when they arrive. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
 
 <img src="docs/media/traps.jpg" alt="Dumb mode, potatoes, upside down, 1984, the diet, the mother-in-law, ads and the elastic" width="100%">
 
