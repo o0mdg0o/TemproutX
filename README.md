@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for very wide screens and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (152 MB, version 1.20.1)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (183 MB, version 1.21.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -20,7 +20,7 @@ It starts like Tempest 2000. Then a capsule turns your guns into rubber ducks, a
 
 <img src="docs/media/zones-2.jpg" alt="Cold Leftovers, Lucky Casino, The Open Plan, The Toy Box, The Laundromat and The Mainframe" width="100%">
 
-There are 72 hand-made levels, from a shipwreck to the inside of your fridge. After that, the game keeps building new ones for as long as you last. The trench changes shape, unrolls or breaks in two while you play. Sometimes it is a duck.
+Each zone is ten levels, a gatecrasher, ten more levels, then the zone boss. Every zone has its own creatures, its own rules and its own crate of records. After the twelfth, the game keeps building deeper ones for as long as you last. The trench changes shape, unrolls or breaks in two while you play. Sometimes it is a duck.
 
 <img src="docs/media/daft-shapes.jpg" alt="Trenches shaped like a duck, a fish, a banana, a mustache, a bone, a cat, underpants, a whale, a sofa, a mushroom, Nessie and a bathtub" width="100%">
 
@@ -28,13 +28,17 @@ Between levels you fall straight into the next one, never the same way twice. Ev
 
 <img src="docs/media/doors.jpg" alt="The twelve doors between the zones, from a brass porthole to a floppy disk shutter" width="100%">
 
+<img src="docs/media/locals.jpg" alt="The twelve locals: anchor, taxi, ember, bone fish, spark, raver, ice cube, loaded die, stapler, tin robot, clothes peg and glitch" width="100%">
+
 ## Supers: far too much, on demand
 
-Kills fill a gold ring in your corner. Once it is full, it drops a gold six-sided capsule under a pillar of light. Catch it and keep it for the right moment: one button sets it off, once. Another button throws it away and gives back a quarter of the ring.
+Kills fill a gold ring in your corner. Once it is full, it drops a gold six-sided capsule under a pillar of light. It belongs to whoever filled the ring. Catch it and keep it for the right moment: one button sets it off, once. Another button throws it away and gives back a quarter of the ring.
 
 <img src="docs/media/supers.jpg" alt="Wub cannon, orbital disco ball, giant jackhammer, chainsaw, rain of washing machines and kaiju mode" width="100%">
 
-If you both fire the same super at once, it becomes a double.
+<img src="docs/media/supers-2.jpg" alt="Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves" width="100%">
+
+There are twelve of them. If you both fire the same super at once, it becomes a double.
 
 ## Everything breaks, and somebody is counting
 
@@ -48,11 +52,13 @@ The new neighbors include a boulder that flattens its friends, a bus with twelve
 
 <img src="docs/media/capsules-in-action.jpg" alt="Rubber ducks, giant burger, wasabi, conga line, mega merge and nuke" width="100%">
 
-There are 22 capsules. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
+There are 30 capsules. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
 
 <img src="docs/media/traps.jpg" alt="Dumb mode, potatoes, upside down, 1984, the diet, the mother-in-law, ads and the elastic" width="100%">
 
 ## Bosses with problems
+
+Twelve bosses, twelve arenas, twelve records and twelve ways to win. Bullets bounce off a shut boss, and the line under its name tells you how to open it. Break Gary's lamp and fight him with the lights on. Pull Granny's wool until it snaps. Dive head first into Big Bertha.
 
 <img src="docs/media/bosses.jpg" alt="Six zone bosses" width="100%">
 
@@ -60,19 +66,25 @@ There are 22 capsules. About one in five in co-op is one of 16 traps, and it shi
 
 <img src="docs/media/guests.jpg" alt="The nine guest bosses, from Sir Quacksalot to Gnomeageddon" width="100%">
 
-A wheel picks one absurd rule before every fight: ducks only, a boss in love, a boss on sale, or one that is far too big.
+The gatecrashers turn up halfway through each zone, and a wheel picks one absurd rule for the fight: ducks only, a boss in love, a boss on sale, or one that is far too big.
 
 ## Fourteen small games
 
 <img src="docs/media/small-games-1.jpg" alt="Hot bomb, Fishball, Town planning, Whack-a-boss, Sumo, Industrial karaoke, Duck curling and Pizza for two" width="100%">
 
-One comes up in every zone. **Party** in the menu plays all fourteen in a row.
+Two come up in every zone. In industrial karaoke you now hear yourselves: TANZ! FEUER! ALLES! **Party** in the menu plays all fourteen in a row.
 
 ## Ten arcade cabinets
 
 <img src="docs/media/arcade.jpg" alt="Breakfast Invaders, Pearl Rush, Chonk's Tower, Late for Work, Conga Caterpillar, Space Potatoes, Save the Goldfish, Soft Landing, Flap Off and Toilet Paper Riders" width="100%">
 
-The early eighties, replayed by our own cast. One cabinet per zone, or all ten in a row with **Arcade** in the menu.
+The early eighties, replayed by our own cast. Two cabinets per zone, or all ten in a row with **Arcade** in the menu.
+
+## Powers and an honest octopus
+
+<img src="docs/media/shop.jpg" alt="Picking a power and visiting Otto's shop, with a small film on every card" width="100%">
+
+Five times a zone you each pick a power, and twice a zone Otto sells you something with a catch. Every card plays a short film of what you are about to get.
 
 ## Ways to play
 

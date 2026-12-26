@@ -6,9 +6,9 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.20.1.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.21.0.
 
-A zone is six levels: ordinary levels, a ridiculous guest boss in the third and the zone boss in the sixth. After twelve zones and 72 hand-made levels, the game builds new ones for as long as you last.
+A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
 | Mode | What it is | How it ends |
 | --- | --- | --- |
@@ -50,35 +50,43 @@ Your gun fires by itself. Your job is to move, dodge, leap and pick the right mo
 
 ## Supers
 
-Six weapons that are far too big for the job.
+Twelve weapons that are far too big for the job.
 
 1. Your kills fill the gold ring in your corner. Expect about one or two supers each per level.
-2. A full ring drops a gold six-sided capsule with a pillar of light and its own fanfare. It is never a trap, and either of you can catch it.
+2. A full ring drops a gold six-sided capsule with a pillar of light and its own fanfare. It is never a trap, and it belongs to whoever filled the ring. Your partner can only take it while you are down. If you miss it, you get 60% of the ring back.
 3. It waits in your corner until you press the super button. You use it once, then it is gone.
 4. If you do not want it, throw it away. You get a quarter of the ring back.
 
 You carry one super at a time, and the ring stays still while you hold one. Nothing can hurt you while a super runs. One super takes at most a third of a boss's health.
 
-![The icons of the six supers](docs/media/super-icons.jpg)
+![The icons of the twelve supers](docs/media/super-icons.jpg)
 
-![The six supers in action](docs/media/supers.jpg)
+![Wub cannon, disco ball, jackhammer, chainsaw, washing machines and kaiju mode](docs/media/supers.jpg)
+
+![Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves](docs/media/supers-2.jpg)
 
 | Super | What it does | Lasts |
 | --- | --- | --- |
 | Wub cannon | One second to charge, then a beam as wide as half the trench | 5 s |
-| Orbital disco ball | Four lasers sweep the trench in time with the music, and three creatures pop on every beat | 8 s |
+| Orbital disco ball | A disco band takes over the music, four lasers sweep the trench on its beat, and three creatures pop on every beat | 8 s |
 | Giant jackhammer | Every beat crushes the most crowded row | 6 s |
 | Chainsaw | Cuts everything in front of you while you run faster | 7 s |
 | Rain of washing machines | Two machines land every half beat and bounce to the bottom | 6 s |
 | Kaiju mode | You are enormous, you breathe fire, and your feet crush the rim on every beat | 8 s |
+| Night train | Eight wagons run round the trench and flatten what is on the line | 6.5 s |
+| Fat lady sings | Every note is a ring that travels to the bottom and takes everybody along | 6 s |
+| Meteor shower | Two rocks land every half beat, and they aim | 6 s |
+| Clone army | Seven more of you stand around the rim, all firing | 7 s |
+| Rented shark | He hunts through the trench and eats whoever is nearest | 7 s |
+| Nobody moves | Time stops for everybody but you two. When it starts again, whoever is left is gone | 5 s |
 
 If you both fire the same super at once, it becomes a double. Two wub cannons cover the whole trench. In a duel, a super also sends creatures to your rival.
 
 ## Capsules
 
-There are 22 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound.
+There are 30 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound.
 
-![The 22 capsules with their names and colors](docs/media/caps.jpg)
+![The 30 capsules with their names and colors](docs/media/caps.jpg)
 
 ### Weapons and help
 
@@ -94,6 +102,14 @@ There are 22 capsules. They drop from kills, drift towards the rim and work as s
 | Black hole | Swallows the whole trench | 2 s |
 | Sonar charge | Your sonar is ready again | Instant |
 | Nuke | One more warhead, three at most | Until used |
+| Mirror gun | The far side of the trench gets your shots too | 12 s |
+| Ricochet | Bullets bounce to the lanes next door | 12 s |
+| Two buzz saws | Two blades circle you and shred what they touch | 11 s |
+| Six mines | Six mines appear in front of you both and wait | Until hit |
+| Deep freeze | Everybody stops, and one bullet breaks them | 3 s |
+| Drum solo | Every beat clears the lanes around you | 9 s |
+| Magnet | Creatures drift into your lane | 8 s |
+| Gold rush | Your points count three times, with a pearl every ten kills | 9 s |
 | Extra life | One shared life, six at most | Instant |
 | Bonus token | Three of them open a small game | Until spent |
 
@@ -118,7 +134,7 @@ The dirty trick is one of four: soap on the lane, a duck glued to the gun, left 
 
 ## Traps
 
-About one co-op capsule in five is a trap. It shivers a little, so you can spot it. A trap hits both players, and each player still standing at the end earns 5 pearls.
+About one co-op capsule in five is a trap. It shivers a little, so you can spot it. A trap hits both players, and each player still standing at the end earns 2 pearls.
 
 Two capsules in a row are never both traps. Boss fights have none, and an extra life or a bonus token is always genuine.
 
@@ -145,7 +161,7 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 
 ## Small games
 
-One small game comes up in every zone, after level 3. Three bonus tokens open an extra one. Party plays all fourteen in a row.
+Two small games come up in every zone, after stops 5 and 14. Three bonus tokens open an extra one. Party plays all fourteen in a row.
 
 ![Hot bomb, Fishball, Town planning, Whack-a-boss, Sumo, Industrial karaoke, Duck curling and Pizza for two](docs/media/small-games-1.jpg)
 
@@ -158,7 +174,7 @@ One small game comes up in every zone, after level 3. Three bonus tokens open an
 | Fishball | Pinball with a fish. MDG has the left flipper, LAK the right | 40 bumps. A lost fish costs four | 32 s |
 | Town planning | Swing a wrecking ball through a town | Flatten 85% | 27 s |
 | Whack-a-boss | Fly over a boss and press fire to hammer it | 28 hits. A granny costs three | 24 s |
-| Industrial karaoke | Press fire when your word reaches your ring. ALLES! is for both | Shout 65% of the words. Wild presses cost points | 25 s |
+| Industrial karaoke | Press fire when your word reaches your ring and you shout it, out loud, in German. ALLES! is for both | Shout 65% of the words. Wild presses cost points | 25 s |
 | Duck curling | One throws: press fire on the gold. The other steers and hammers fire to sweep | 10 points with four ducks, worth 5, 3 or 1 | 32 s |
 | Pizza for two | Carry a pizza between you through traffic, not too close, not too far | Keep 4 slices of 8 | 25 s |
 | Tug of war | Both hammer fire against a boss. On the beat counts double | Pull him past the line | 22 s |
@@ -167,9 +183,9 @@ One small game comes up in every zone, after level 3. Three bonus tokens open an
 | Bubble Wrap | Shoot bubbles. Touching bubbles of one color chain | Pop 95% | 15 s |
 | Slipstream | Follow the trail of notes in your color | 65% in tune | 15 s |
 
-### Against each other: win 20 pearls
+### Against each other: win 7 pearls
 
-The loser gets 5 pearls. A draw pays 10 each.
+The loser gets 2 pearls. A draw pays 4 each.
 
 | Game | What you do | To win | Time |
 | --- | --- | --- | --- |
@@ -179,7 +195,7 @@ The loser gets 5 pearls. A draw pays 10 each.
 
 ## The arcade
 
-Ten cabinets in the spirit of the early eighties, played by our own cast. One comes up in every zone, after level 5. **Arcade** in the menu plays all ten in a row. Fire shoots, jumps, flaps or thrusts, depending on the cabinet.
+Ten cabinets in the spirit of the early eighties, played by our own cast. Two come up in every zone, after stops 9 and 18. **Arcade** in the menu plays all ten in a row. Fire shoots, jumps, flaps or thrusts, depending on the cabinet.
 
 ![The ten cabinets](docs/media/arcade.jpg)
 
@@ -238,11 +254,11 @@ Eighteen outlines are plain daft: a rubber duck, a fish, a banana, a mustache, a
 
 ### Forks
 
-After levels 1 and 4 the road splits while you fall. Left is the easy road, with fewer creatures. Right is trouble, with more creatures and double pearls. If you disagree, it is trouble.
+After stops 2, 6, 13 and 17 of a zone, the road splits while you fall. Left is the easy road, with fewer creatures. Right is trouble, with more creatures and double pearls. If you disagree, it is trouble.
 
 ## Creatures and bosses
 
-Fifteen kinds of creature climb the trench. If one catches you on the rim, it drags you down.
+Twenty-seven kinds of creature climb the trench. Twelve of them are locals: each lives in one zone and has a habit you can learn, because everything counts beats. If one catches you on the rim, it drags you down.
 
 ![Eight creatures: fry, eel, jellyfish, urchin, crab, pufferfish, blob and clam](docs/media/mobs.jpg)
 
@@ -266,9 +282,30 @@ Fifteen kinds of creature climb the trench. If one catches you on the rim, it dr
 
 ![Boulder, disco balls, dolls, the bus, sardines and the thief](docs/media/newcomers.jpg)
 
-Mini-bosses are ordinary creatures with a crown and a name, such as Big Kevin or Moist Dave. Each pays pearls and drops a capsule.
+### The locals
 
-### Guests, third level of a zone
+![The twelve locals](docs/media/locals.jpg)
+
+| Zone | Local | Its habit |
+| --- | --- | --- |
+| Wreck Bay | Anchor | Hangs still, then drops a length of chain. It hits three lanes when it lands |
+| Neon City | Taxi | Fast, and changes lane without looking |
+| The Vents | Ember | Sets fire to the lane it is on, and spits when it dies |
+| Whalebone | Bone fish | Falls to pieces, then gets up once more |
+| The Storm | Spark | Jumps to another lane on every beat |
+| Club Abyss | Raver | Only moves on the beat, and never in a straight line |
+| Cold Leftovers | Ice cube | Slides back when you hit it. Splinters when it breaks |
+| Lucky Casino | Loaded die | Rolls one to three lanes sideways |
+| The Open Plan | Stapler | Stops halfway and fires staples in bursts |
+| The Toy Box | Tin robot | Two beats of running, two beats of nothing |
+| The Laundromat | Clothes peg | Walks round and round the rim |
+| The Mainframe | Glitch | Skips ahead, and sometimes there are suddenly two |
+
+The floor bites too. A stretch of lanes near one of you lights up red, then it burns. The deeper you are, the wider and quicker it gets.
+
+Mini-bosses are ordinary creatures with a crown and a name, such as Big Kevin or Moist Dave. Each pays a pearl and drops a capsule.
+
+### Gatecrashers, stop 11 of a zone
 
 ![The nine guest bosses](docs/media/guests.jpg)
 
@@ -284,30 +321,32 @@ Mini-bosses are ordinary creatures with a crown and a name, such as Big Kevin or
 | Big Mouth Barry | One stands on a yellow ring to hold him open, the other shoots inside |
 | Gnomeageddon | He was behind you the whole time |
 
-### Zone bosses, sixth level
+### Zone bosses, stop 22
 
 ![The six zone bosses](docs/media/bosses.jpg)
 
 ![The six bosses of the later zones](docs/media/bosses-2.jpg)
 
-| Zone | Boss |
-| --- | --- |
-| Wreck Bay | Gary, party angler |
-| Neon City | Auntie Medusa, in curlers |
-| The Vents | Cool Uncle Kraken |
-| Whalebone | The Baron, freshly waxed |
-| The Storm | Granny Pincers, still knitting |
-| Club Abyss | His Majesty the Woodlouse |
-| Cold Leftovers | Madame Brie, past her date |
-| Lucky Casino | Lucky Lou, never pays |
-| The Open Plan | Sandra 3000, paper jam |
-| The Toy Box | Jack, too big for his box |
-| The Laundromat | Big Bertha, spin cycle |
-| The Mainframe | Floppy Phil, 1.44 MB of rage |
+Each boss has its own arena, its own record and its own way of being opened. While a boss is shut, bullets bounce off and big blows only do a third of their damage. The yellow line under its name tells you what to do. When it turns green, shoot. At two thirds and at one third of its health, it gets worse and leaves you a capsule.
+
+| Boss | Arena | How to win |
+| --- | --- | --- |
+| Gary, party angler | The Last Lamp | He fights in the dark. Break his lamp, then hit him while he is blinded |
+| Auntie Medusa, in curlers | Salon Medusa | Six curlers circle her head. Shoot them all off. Leap when she looks at you |
+| Cool Uncle Kraken | The Broken Hull | Shoot his five arms back down their lanes. Every arm that lets go hurts him. With no arms left, he is open |
+| The Baron, freshly waxed | The Racetrack | His shell sends bullets back. Leap over him while he rolls, and shoot when he is dizzy |
+| Granny Pincers, still knitting | The Loom | She ties the two of you together. Get as far apart as you can until the wool snaps |
+| His Majesty the Woodlouse | The Royal Dance Floor | Only shots fired from the gold lanes count. The next gold lanes flash white, and the rest of the floor burns |
+| Madame Brie, past her date | The Cheese Cellar | She melts into pieces that climb. Shoot them before they get out, or they heal her |
+| Lucky Lou, never pays | Three Reels | One reel per valley. Your bullet stops it. Three of a kind is the jackpot, two is a small win |
+| Sandra 3000, paper jam | The Copy Room | She copies herself and shuffles. Follow the original. Shooting a copy jams the paper, in your direction |
+| Jack, too big for his box | Inside the Box | Eight clicks with the lid shut, then he pops out near you. Leap, then hit him with everything |
+| Big Bertha, spin cycle | The Drum | She spins you round. When the door opens, bullets only tickle: dive into her |
+| Floppy Phil, 1.44 MB of rage | Track Zero | Shoot through the green gap in his firewall, and follow it. He wipes the floor in four sectors, in the order they light up |
 
 ### The wheel
 
-Before each boss, a wheel picks one absurd rule.
+Before each gatecrasher, a wheel picks one absurd rule. Zone bosses have enough rules of their own.
 
 | Rule | Effect |
 | --- | --- |
@@ -321,6 +360,14 @@ Before each boss, a wheel picks one absurd rule.
 | Musical chairs | You two keep swapping places |
 | Glass cannon | Triple damage |
 | Far too big | A giant boss with more health |
+
+## Difficulty
+
+The trench watches you. Finish a level without going down and the next one sends more, faster. Go down often and it eases off. Each zone starts a little calmer than the last one ended, then climbs to its boss. Bosses grow with the powers you carry.
+
+## The camera
+
+It keeps the whole rim in view and leans towards whatever matters: the two of you, then the creatures about to reach the rim, then a bubble or a gold capsule on its way. It rises over the floor and ducks under the roof when that is where you are. The more dangerous it gets, the steadier it holds.
 
 ## The bill
 
@@ -357,11 +404,11 @@ Turn **Shake and flashes** off in the menu for plain, calm falls.
 
 ## Between levels: powers, shop and races
 
-![Picking a power, Otto's shop, the race and the chase](docs/media/between-levels.jpg)
+![Picking a power and visiting Otto, with a small film on every card](docs/media/shop.jpg)
 
 ### Powers
 
-After levels 2 and 6 of a zone, each of you picks one power out of three. Powers last the whole run, go up to level 5 and show on your ship.
+After stops 3, 7, 11, 16 and 22 of a zone, each of you picks one power out of three. A short film on each card shows what it does. Powers last the whole run, go up to level 5 and show on your ship.
 
 Powers come in seven pairs. Own both halves and they fuse, which adds a level to each. If each of you owns one half, fire both sonars together for that pair’s giant attack.
 
@@ -377,7 +424,7 @@ Powers come in seven pairs. Own both halves and they fuse, which adds a level to
 
 ### Honest Otto’s shop
 
-Otto the octopus sells between zones. Pearls come from kills, bosses, races and small games. Prices below are the base price and rise with each zone.
+Otto the octopus opens after every gatecrasher and every zone boss. Pearls come from kills, bosses, races and small games, and there are enough for about one good thing per visit. Prices below are for the first visit and rise by 30% of that each time.
 
 | Item | Pearls | What it does | The catch |
 | --- | --- | --- | --- |
@@ -391,16 +438,16 @@ Otto the octopus sells between zones. Pearls come from kills, bosses, races and 
 
 ### The race and the chase
 
-After each zone boss you get one or the other, in turn.
+After a zone boss you get a race, a Whale Pinata, the chase or a Slipstream, in turn.
 
-- **The race:** 21 seconds. Leap the walls, ride the green arrows and collect pearls. The winner gets 12 pearls and a crown, the loser 5. If neither of you hits a wall, you win a life.
+- **The race:** 21 seconds. Leap the walls, ride the green arrows and collect pearls. The winner gets 6 pearls and a crown, the loser 3. If neither of you hits a wall, you win a life.
 - **The chase:** Dustin the vacuum comes after you. Shots push him back. Leap when a lane glows.
 
 ### Everything else worth knowing
 
-- **Rave mode:** chain 120 kills. For seven seconds you fire faster and every kill explodes.
+- **Rave mode:** chain 280 kills. For seven seconds you fire faster and every kill explodes.
 - **Score multiplier:** it grows by one for every 8 kills in a chain, up to x8. Getting hit resets it.
-- **Extra life:** you win one every 5 million points in co-op.
+- **Extra life:** you win one every 15 million points in co-op.
 - **Rescue:** when your partner goes down, catch the bubble and no life is lost.
 - **The baby fish:** it follows you with three hearts. Keep it alive and it grows, learns to shoot, then eats creatures.
 - **Prizes:** after each level you both get an award and a hat, usually an insult.
