@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.30.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.31.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -36,8 +36,8 @@ Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer c
 ![The screen during a level](docs/media/screen.jpg)
 
 - **Top middle:** score, shared lives, multiplier, bonus tokens and the baby fish.
-- **The road, under the score:** the twenty-two stops of the zone. The bright one is where you are, and it fills up as the level empties. The signs show what comes after a stop: a power to pick, a party game, an arcade game or another kind of game. The crown is the gatecrasher, the skull is the boss.
-- **In your corner:** the long bar is your sonar. Under it are your nukes, your dive and your pearls. A dim icon is not ready. The gold ring is your next super.
+- **The road, under the score:** the twenty-two stops of the zone, each drawn in the shape of its trench. The yellow one is where you are, and it fills up as the level empties. The signs show what comes after a stop: a power to pick, a party game, an arcade game or another kind of game. The crown is the gatecrasher, the skull is the boss.
+- **In your corner:** the long bar is your sonar. Under it are your nukes, your dive and your pearls. A dim icon is not ready. The gold ring is your next super. When the sonar is full, its bar blinks and names the key, and the sonar sign pulses above your ship.
 
 ## Controls
 
@@ -94,15 +94,96 @@ You carry one super at a time, and the ring stays still while you hold one. Noth
 | Night train | Eight wagons run round the trench and flatten what is on the line | 6.5 s |
 | Fat lady sings | Every note is a ring that travels to the bottom and takes everybody along | 6 s |
 | Meteor shower | Two rocks land every half beat, and they aim | 6 s |
-| Clone army | Seven more of you stand around the rim, all firing | 7 s |
+| Clone army | Seven more of you march in to an old German march, helmets on, then fire their muskets together | 8 s |
 | Rented shark | He hunts through the trench and eats whoever is nearest | 7 s |
 | Nobody moves | Time stops for everybody but you two. When it starts again, whoever is left is gone | 5 s |
 
 If you both fire the same super at once, it becomes a double. Two wub cannons cover the whole trench. In a duel, a super also sends creatures to your rival.
 
+### Two different supers make an ultimate
+
+![Six of the ultimates, seen in play](docs/media/ultimates.jpg)
+
+When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one attack that lasts sixteen beats. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
+
+There are sixty-six pairs and ten kinds of attack: a stampede, a drill, a chorus line, things that fall from the sky, two walls that close, half the trench at a time, a wheel, a last tour, a collapse, and one that doubles every beat.
+
+<details><summary>All sixty-six names</summary>
+
+| Super | Super | Ultimate |
+| --- | --- | --- |
+| Wub cannon | Disco ball | Bass fever |
+| Wub cannon | Giant foot | Seismic sole |
+| Wub cannon | Chainsaw | Bone conductor |
+| Wub cannon | Washing machines | Heavy rotation |
+| Wub cannon | Kaiju mode | The big growl |
+| Wub cannon | Night train | The bass line |
+| Wub cannon | Fat lady sings | Glass ceiling |
+| Wub cannon | Meteor shower | Falling octaves |
+| Wub cannon | Clone army | Wall of sound |
+| Wub cannon | Rented shark | Bass fishing |
+| Wub cannon | Nobody moves | The big bang |
+| Disco ball | Giant foot | Dance floor killer |
+| Disco ball | Chainsaw | Cutting shapes |
+| Disco ball | Washing machines | Rinse and repeat |
+| Disco ball | Kaiju mode | Monster moves |
+| Disco ball | Night train | The funk express |
+| Disco ball | Fat lady sings | Phantom of the disco |
+| Disco ball | Meteor shower | Saturn night fever |
+| Disco ball | Clone army | Military two-step |
+| Disco ball | Rented shark | Shark night fever |
+| Disco ball | Nobody moves | Freeze dance |
+| Giant foot | Chainsaw | Emergency pedicure |
+| Giant foot | Washing machines | Sock eater |
+| Giant foot | Kaiju mode | Stomping ground |
+| Giant foot | Night train | Mind the gap |
+| Giant foot | Fat lady sings | Toe curler |
+| Giant foot | Meteor shower | One giant leap |
+| Giant foot | Clone army | Boots on the ground |
+| Giant foot | Rented shark | Foot in mouth |
+| Giant foot | Nobody moves | Dead stop |
+| Chainsaw | Washing machines | Shred cycle |
+| Chainsaw | Kaiju mode | Claws and effect |
+| Chainsaw | Night train | Sawmill express |
+| Chainsaw | Fat lady sings | Scream queen |
+| Chainsaw | Meteor shower | Splitting headache |
+| Chainsaw | Clone army | The lumber army |
+| Chainsaw | Rented shark | Jawbreaker |
+| Chainsaw | Nobody moves | Final cut |
+| Washing machines | Kaiju mode | Monster load |
+| Washing machines | Night train | Runaway laundry |
+| Washing machines | Fat lady sings | Soap opera |
+| Washing machines | Meteor shower | Boil wash |
+| Washing machines | Clone army | Clean sweep |
+| Washing machines | Rented shark | Shark in the drum |
+| Washing machines | Nobody moves | Eternal tumble dry |
+| Kaiju mode | Night train | Commuter crush |
+| Kaiju mode | Fat lady sings | The lady and the lizard |
+| Kaiju mode | Meteor shower | Extinction day |
+| Kaiju mode | Clone army | The army is useless |
+| Kaiju mode | Rented shark | Food chain |
+| Kaiju mode | Nobody moves | Jurassic pause |
+| Night train | Fat lady sings | Full steam soprano |
+| Night train | Meteor shower | The comet line |
+| Night train | Clone army | Troop train |
+| Night train | Rented shark | Shark on rails |
+| Night train | Nobody moves | Delayed forever |
+| Fat lady sings | Meteor shower | She brought the house down |
+| Fat lady sings | Clone army | Battle hymn |
+| Fat lady sings | Rented shark | Shark, the musical |
+| Fat lady sings | Nobody moves | Hold that note |
+| Meteor shower | Clone army | Orbital parade |
+| Meteor shower | Rented shark | Shark shower |
+| Meteor shower | Nobody moves | End of days |
+| Clone army | Rented shark | Shark patrol |
+| Clone army | Nobody moves | Stand at ease |
+| Rented shark | Nobody moves | Frozen fish |
+
+</details>
+
 ## Capsules
 
-There are 41 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
+There are 41 capsules. Every run deals them in its own order, and none comes back before you have been offered all the others. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
 
 ![The 41 capsules with their names and colors](docs/media/caps.jpg)
 
@@ -203,7 +284,9 @@ Two small games come up in every zone, after stops 5 and 14. Three bonus tokens 
 
 ![Hot bomb, Fishball, Town planning, Whack-a-boss, Sumo, Industrial karaoke, Duck curling and Pizza for two](docs/media/small-games-1.jpg)
 
-![Gas station, Tug of war, Reef Wrecker, Whale Pinata, Bubble Wrap and Slipstream](docs/media/small-games-2.jpg)
+![Gas station, Tug of war, Reef Wrecker, an older whale, Bubble Wrap and Slipstream](docs/media/small-games-2.jpg)
+
+![The whale, swimming past and coming up](docs/media/whale.jpg)
 
 ### Together: win one shared life
 
@@ -217,7 +300,7 @@ Two small games come up in every zone, after stops 5 and 14. Three bonus tokens 
 | Pizza for two | Carry a pizza between you through traffic, not too close, not too far | Keep 4 slices of 8 | 25 s |
 | Tug of war | Both hammer fire against a boss. On the beat counts double | Pull him past the line | 22 s |
 | Reef Wrecker | Brick breaker: each of you guards one end | Break 85% | 45 s |
-| Whale Pinata | Shoot the whale before it swims off | Smash it | 20 s |
+| The whale | Break the armor off a humpback. Fly through the gap in her song, and leave the red mark when she dives | Break all twelve plates | 38 s |
 | Bubble Wrap | Shoot bubbles. Touching bubbles of one color chain | Pop 95% | 15 s |
 | Slipstream | Follow the trail of notes in your color | 65% in tune | 15 s |
 
@@ -313,7 +396,7 @@ Eighteen outlines are plain daft: a rubber duck, a fish, a banana, a mustache, a
 
 ### Forks
 
-After stops 2, 6, 13 and 17 of a zone, the road splits while you fall. Left is the easy road, with fewer creatures. Right is trouble, with more creatures and double pearls. If you disagree, it is trouble.
+After stops 2, 6, 13 and 17 of a zone, the road splits while you fall. The green side makes the next level easy, with a third fewer creatures. The red side makes it hard, with a fifth more creatures, but every pearl you earn counts double. Pearls are what you pay with in the shop. If you disagree, it is the hard one.
 
 ## Creatures and bosses
 
@@ -497,7 +580,7 @@ Otto the octopus opens after every gatecrasher and every zone boss. Pearls come 
 
 ### The race and the chase
 
-After a zone boss you get a race, a Whale Pinata, the chase or a Slipstream, in turn.
+After a zone boss you get a race, the whale, the chase or a Slipstream, in turn.
 
 - **The race:** 21 seconds. Leap the walls, ride the green arrows and collect pearls. The winner gets 6 pearls and a crown, the loser 3. If neither of you hits a wall, you win a life.
 - **The chase:** Dustin the vacuum comes after you. Shots push him back. Leap when a lane glows.

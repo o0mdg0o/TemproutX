@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for any screen and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (189 MB, version 1.30.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (189 MB, version 1.31.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -38,7 +38,9 @@ Kills fill a gold ring in your corner. Once it is full, it drops a gold six-side
 
 <img src="docs/media/supers-2.jpg" alt="Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves" width="100%">
 
-There are twelve of them. If you both fire the same super at once, it becomes a double.
+There are twelve of them. If you both fire the same super at once, it becomes a double. Two different ones make an ultimate, and there are sixty-six of those.
+
+<img src="docs/media/ultimates.jpg" alt="Six ultimates in play" width="100%">
 
 ## Everything breaks, and somebody is counting
 
@@ -136,6 +138,6 @@ No sound with a Bluetooth headset while you are on a call? Press F4 until you he
 
 ---
 
-<sub>The sound effects are cut from real recordings: the USC Cinema and Sunset Editorial tapes on the Internet Archive (CC0), the FilmCow sound library, and CC0 clips from Freesound. The parade drums are from the Versilian Community Sample Library (CC0). The disco record is played with the FluidR3 GM soundfont (MIT).</sub>
+<sub>The sound effects are cut from real recordings: the USC Cinema and Sunset Editorial tapes on the Internet Archive (CC0), the FilmCow sound library, and CC0 clips from Freesound. The parade drums are from the Versilian Community Sample Library (CC0). The disco record is played with the FluidR3 GM soundfont (MIT). The clone army marches to Alte Kameraden by Carl Teike, played by the United States Marine Band in 1921 (public domain). The whale is a humpback recorded by NOAA (public domain).</sub>
 
 <sub>TemproutX is a fan-made homage to Tempest 2000. It uses no code, graphics or sound from it and is not affiliated with its owners. The game flashes a lot, so take care if you are sensitive to flashing lights.</sub>
