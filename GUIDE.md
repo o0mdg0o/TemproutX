@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.29.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.30.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -36,6 +36,7 @@ Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer c
 ![The screen during a level](docs/media/screen.jpg)
 
 - **Top middle:** score, shared lives, multiplier, bonus tokens and the baby fish.
+- **The road, under the score:** the twenty-two stops of the zone. The bright one is where you are, and it fills up as the level empties. The signs show what comes after a stop: a power to pick, a party game, an arcade game or another kind of game. The crown is the gatecrasher, the skull is the boss.
 - **In your corner:** the long bar is your sonar. Under it are your nukes, your dive and your pearls. A dim icon is not ready. The gold ring is your next super.
 
 ## Controls
@@ -85,7 +86,7 @@ You carry one super at a time, and the ring stays still while you hold one. Noth
 | Super | What it does | Lasts |
 | --- | --- | --- |
 | Wub cannon | One second to charge, then a beam as wide as half the trench | 5 s |
-| Orbital disco ball | A disco band takes over the music, four lasers sweep the trench on its beat, and three creatures pop on every beat | 8 s |
+| Orbital disco ball | The music fades over to a disco record and back, four lasers sweep the trench on its beat, and three creatures pop on every beat | 8 s |
 | Giant foot | Bounds from one creature to the next and lands on every other beat. Every landing flattens the neighbors and breaks wind | 9 s |
 | Chainsaw | Cuts everything in front of you while you run faster | 7 s |
 | Rain of washing machines | Two machines land every half beat and bounce to the bottom | 6 s |
