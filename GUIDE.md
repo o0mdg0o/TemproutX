@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.33.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.34.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -104,9 +104,9 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 ![Six of the ultimates, seen in play](docs/media/ultimates.jpg)
 
-When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one attack that lasts sixteen beats. The tune of the level fades out, the ultimate plays its own music, and the tune comes back on the beat. One theme runs through all of them, with a different band for each kind of attack. The disco ball brings its disco record, and the clone army its march. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
+When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one number that lasts twelve to twenty beats. The tune of the level fades out, the ultimate plays its own music, and the tune comes back on the beat. Each number has a style of music of its own. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
 
-There are sixty-six pairs and ten kinds of attack: a stampede, a drill, a chorus line, things that fall from the sky, two walls that close, half the trench at a time, a wheel, a last tour, a collapse, and one that doubles every beat.
+There are sixty-six pairs and sixteen numbers: a cabaret with a curtain, a twister, bowling, a spin cycle in waltz time, a food chain, a train that grows, a pause, an equalizer, a glass ceiling, a kick-off, a parade, a planet, a big bang, a sawmill, an ice rink and a bubble bath.
 
 <details><summary>All sixty-six names</summary>
 
@@ -119,14 +119,14 @@ There are sixty-six pairs and ten kinds of attack: a stampede, a drill, a chorus
 | Wub cannon | Kaiju mode | The big growl |
 | Wub cannon | Night train | The bass line |
 | Wub cannon | Fat lady sings | Glass ceiling |
-| Wub cannon | Meteor shower | Falling octaves |
+| Wub cannon | Meteor shower | Collapsing star |
 | Wub cannon | Clone army | Wall of sound |
 | Wub cannon | Rented shark | Bass fishing |
 | Wub cannon | Nobody moves | The big bang |
 | Disco ball | Giant foot | Dance floor killer |
 | Disco ball | Chainsaw | Cutting shapes |
 | Disco ball | Washing machines | Rinse and repeat |
-| Disco ball | Kaiju mode | Monster moves |
+| Disco ball | Kaiju mode | King pin |
 | Disco ball | Night train | The funk express |
 | Disco ball | Fat lady sings | Phantom of the disco |
 | Disco ball | Meteor shower | Saturn night fever |
@@ -135,18 +135,18 @@ There are sixty-six pairs and ten kinds of attack: a stampede, a drill, a chorus
 | Disco ball | Nobody moves | Freeze dance |
 | Giant foot | Chainsaw | Emergency pedicure |
 | Giant foot | Washing machines | Sock eater |
-| Giant foot | Kaiju mode | Stomping ground |
+| Giant foot | Kaiju mode | Lizard over the bar |
 | Giant foot | Night train | Mind the gap |
-| Giant foot | Fat lady sings | Toe curler |
+| Giant foot | Fat lady sings | The can-can |
 | Giant foot | Meteor shower | One giant leap |
 | Giant foot | Clone army | Boots on the ground |
 | Giant foot | Rented shark | Foot in mouth |
-| Giant foot | Nobody moves | Dead stop |
+| Giant foot | Nobody moves | Waiting for the other shoe |
 | Chainsaw | Washing machines | Shred cycle |
 | Chainsaw | Kaiju mode | Claws and effect |
 | Chainsaw | Night train | Sawmill express |
 | Chainsaw | Fat lady sings | Scream queen |
-| Chainsaw | Meteor shower | Splitting headache |
+| Chainsaw | Meteor shower | Saw storm |
 | Chainsaw | Clone army | The lumber army |
 | Chainsaw | Rented shark | Jawbreaker |
 | Chainsaw | Nobody moves | Final cut |
@@ -175,7 +175,7 @@ There are sixty-six pairs and ten kinds of attack: a stampede, a drill, a chorus
 | Meteor shower | Clone army | Orbital parade |
 | Meteor shower | Rented shark | Shark shower |
 | Meteor shower | Nobody moves | End of days |
-| Clone army | Rented shark | Shark patrol |
+| Clone army | Rented shark | Sharks on ice |
 | Clone army | Nobody moves | Stand at ease |
 | Rented shark | Nobody moves | Frozen fish |
 
