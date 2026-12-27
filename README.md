@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for very wide screens and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (184 MB, version 1.22.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (184 MB, version 1.23.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -34,7 +34,7 @@ Between levels you fall straight into the next one, never the same way twice. Ev
 
 Kills fill a gold ring in your corner. Once it is full, it drops a gold six-sided capsule under a pillar of light. It belongs to whoever filled the ring. Catch it and keep it for the right moment: one button sets it off, once. Another button throws it away and gives back a quarter of the ring.
 
-<img src="docs/media/supers.jpg" alt="Wub cannon, orbital disco ball, giant jackhammer, chainsaw, rain of washing machines and kaiju mode" width="100%">
+<img src="docs/media/supers.jpg" alt="Wub cannon, orbital disco ball, giant foot, chainsaw, rain of washing machines and kaiju mode" width="100%">
 
 <img src="docs/media/supers-2.jpg" alt="Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves" width="100%">
 

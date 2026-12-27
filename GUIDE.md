@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.22.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.23.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -61,7 +61,7 @@ You carry one super at a time, and the ring stays still while you hold one. Noth
 
 ![The icons of the twelve supers](docs/media/super-icons.jpg)
 
-![Wub cannon, disco ball, jackhammer, chainsaw, washing machines and kaiju mode](docs/media/supers.jpg)
+![Wub cannon, disco ball, giant foot, chainsaw, washing machines and kaiju mode](docs/media/supers.jpg)
 
 ![Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves](docs/media/supers-2.jpg)
 
@@ -69,7 +69,7 @@ You carry one super at a time, and the ring stays still while you hold one. Noth
 | --- | --- | --- |
 | Wub cannon | One second to charge, then a beam as wide as half the trench | 5 s |
 | Orbital disco ball | A disco band takes over the music, four lasers sweep the trench on its beat, and three creatures pop on every beat | 8 s |
-| Giant jackhammer | Every beat crushes the most crowded row | 6 s |
+| Giant foot | Hops from one creature to the next on the beat, twice as fast in a crowd. Every landing flattens the neighbors and breaks wind | 7 s |
 | Chainsaw | Cuts everything in front of you while you run faster | 7 s |
 | Rain of washing machines | Two machines land every half beat and bounce to the bottom | 6 s |
 | Kaiju mode | You are enormous, you breathe fire, and your feet crush the rim on every beat | 8 s |
