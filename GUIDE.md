@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.25.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.26.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -85,7 +85,7 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 ## Capsules
 
-There are 41 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound.
+There are 41 capsules. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
 
 ![The 41 capsules with their names and colors](docs/media/caps.jpg)
 
@@ -137,7 +137,7 @@ The dirty trick is one of four: soap on the lane, a duck glued to the gun, left 
 
 ![Goats, cows, a chicken and her chick, a piano, a cat, a pig, a toilet, a gnome, a baguette, a telephone and a sausage dog](docs/media/silly.jpg)
 
-Each of these makes a small noise when it leaves and a very big one when it lands. No two goats sound alike.
+Each of these makes a small noise when it leaves and a very big one when it lands. No two goats sound alike, and one of them is a man.
 
 | Capsule | What it does | Lasts |
 | --- | --- | --- |
