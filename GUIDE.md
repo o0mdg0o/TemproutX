@@ -137,7 +137,7 @@ The dirty trick is one of four: soap on the lane, a duck glued to the gun, left 
 
 ![Goats, cows, a chicken and her chick, a piano, a cat, a pig, a toilet, a gnome, a baguette, a telephone and a sausage dog](docs/media/silly.jpg)
 
-Each of these makes a small noise when it leaves and a very big one when it lands. No two goats sound alike, and one of them is a man.
+Each of these makes a small noise when it leaves and a very big one when it lands. No two goats sound alike.
 
 | Capsule | What it does | Lasts |
 | --- | --- | --- |
