@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for any screen and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (189 MB, version 1.31.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (189 MB, version 1.32.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -138,6 +138,6 @@ No sound with a Bluetooth headset while you are on a call? Press F4 until you he
 
 ---
 
-<sub>The sound effects are cut from real recordings: the USC Cinema and Sunset Editorial tapes on the Internet Archive (CC0), the FilmCow sound library, and CC0 clips from Freesound. The parade drums are from the Versilian Community Sample Library (CC0). The disco record is played with the FluidR3 GM soundfont (MIT). The clone army marches to Alte Kameraden by Carl Teike, played by the United States Marine Band in 1921 (public domain). The whale is a humpback recorded by NOAA (public domain).</sub>
+<sub>The sound effects are cut from real recordings: the USC Cinema and Sunset Editorial tapes on the Internet Archive (CC0), the FilmCow sound library, and CC0 clips from Freesound. The parade drums are from the Versilian Community Sample Library (CC0). The disco record and the music of the ultimates are played with the FluidR3 GM soundfont (MIT). The clone army marches to Alte Kameraden by Carl Teike, played by the United States Marine Band in 1921 (public domain). The whale is a humpback recorded by NOAA (public domain).</sub>
 
 <sub>TemproutX is a fan-made homage to Tempest 2000. It uses no code, graphics or sound from it and is not affiliated with its owners. The game flashes a lot, so take care if you are sensitive to flashing lights.</sub>

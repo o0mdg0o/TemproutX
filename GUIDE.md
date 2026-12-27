@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.31.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.32.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -104,7 +104,7 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 ![Six of the ultimates, seen in play](docs/media/ultimates.jpg)
 
-When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one attack that lasts sixteen beats. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
+When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one attack that lasts sixteen beats. The tune of the level fades out, the ultimate plays its own music, and the tune comes back on the beat. One theme runs through all of them, with a different band for each kind of attack. The disco ball brings its disco record, and the clone army its march. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
 
 There are sixty-six pairs and ten kinds of attack: a stampede, a drill, a chorus line, things that fall from the sky, two walls that close, half the trench at a time, a wheel, a last tour, a collapse, and one that doubles every beat.
 
@@ -271,7 +271,7 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 | Left is right | Your controls are reversed | 4.5 s |
 | Joined at the hip | An elastic pulls you back together | 6.5 s |
 | The diet | Stand still and you swell, slow down and fire less. Keep moving | 7 s |
-| A word from our sponsors | Ad boards block your shots until you shoot them closed | 7 s |
+| A word from our sponsors | Video ads hang in the trench and stop your bullets. Shoot them until the red line is full to skip them | 7 s |
 | Your mother-in-law | She follows you, nags, cuts your fire and takes pearls | 7 s |
 | Return to sender | Your bullets come back. Leap over them | 6 s |
 | It is 1984 | Big green pixels and beeping music | 6.5 s |
