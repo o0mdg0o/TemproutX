@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.28.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.29.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -27,6 +27,7 @@ Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer c
 
 ![The main menu](docs/media/menu.jpg)
 
+- Two computer pilots play behind the menu. The trench changes every 26 seconds, and all twelve zones pass before one comes back.
 - One list at a time. Arrows or the stick move the white bar, Enter or A selects, Esc or B goes back.
 - **Play** starts a run and holds who flies, the difficulty and the starting zone. **Other modes** has everything else.
 - **Settings** has four pages: Sound, Picture, Controls and Game. Tab, or LB and RB, turns the pages. Left and right change a value. You can open it from the pause screen too.
