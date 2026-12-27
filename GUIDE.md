@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.27.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.28.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -21,6 +21,21 @@ A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone bo
 | Daily dive | The same dive for everybody that day, one scored try | No lives left |
 
 Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer can fly either ship.
+
+
+## The menu and the screen
+
+![The main menu](docs/media/menu.jpg)
+
+- One list at a time. Arrows or the stick move the white bar, Enter or A selects, Esc or B goes back.
+- **Play** starts a run and holds who flies, the difficulty and the starting zone. **Other modes** has everything else.
+- **Settings** has four pages: Sound, Picture, Controls and Game. Tab, or LB and RB, turns the pages. Left and right change a value. You can open it from the pause screen too.
+- **How to play** has the keys and the moves.
+
+![The screen during a level](docs/media/screen.jpg)
+
+- **Top middle:** score, shared lives, multiplier, bonus tokens and the baby fish.
+- **In your corner:** the long bar is your sonar. Under it are your nukes, your dive and your pearls. A dim icon is not ready. The gold ring is your next super.
 
 ## Controls
 
@@ -415,7 +430,7 @@ It keeps the whole rim in view and leans towards whatever matters: the two of yo
 
 Supers and explosions punch holes in the floor. The holes are only for show: nobody falls in, and they grow back within seconds. Scenery explodes too.
 
-The damage so far is under your score. At the end of the level you get an itemized invoice, and the more you broke, the more points it pays.
+At the end of the level you get an itemized invoice, and the more you broke, the more points it pays.
 
 ## The way down
 
@@ -442,7 +457,7 @@ Every zone has its own door:
 | The Laundromat | A washing machine door |
 | The Mainframe | A floppy disk shutter |
 
-Turn **Shake and flashes** off in the menu for plain, calm falls.
+Turn **Shake and flashes** off in Settings, Game, for plain, calm falls.
 
 ## Between levels: powers, shop and races
 
@@ -529,6 +544,6 @@ Google and Cloudflare tell each machine its public address, as they do for most 
 A Bluetooth headset has a music mode and a call mode. When Discord opens the microphone, Windows can switch the headset to call mode and leave the music side silent.
 
 - Press **F4** at any time, even while playing, to send the game to the next sound output. Stop when you hear it. The game remembers your choice.
-- The same choice is in the menu, as **Sound**.
+- The same choice is in Settings, Sound.
 - If the game is only very quiet during calls, set **Attenuation** to 0% in Discord's voice settings. In the Windows sound control panel, open **Communications** and choose **Do nothing**.
 - Music sounds duller in call mode. That is a limit of Bluetooth. A separate microphone, or the one in your webcam, keeps the headset in music mode.
