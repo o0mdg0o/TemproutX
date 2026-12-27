@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.23.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.24.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -17,6 +17,7 @@ A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone bo
 | Rave, no stops | One endless level. New shape, new power and more speed every half minute | No lives left |
 | Party | All fourteen small games in a row, about five minutes | After the last game |
 | Arcade | All ten cabinets in a row, about six minutes | After the last cabinet |
+| Channel hop | All twelve other games in a row, about eight minutes | After the last channel |
 | Daily dive | The same dive for everybody that day, one scored try | No lives left |
 
 Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer can fly either ship.
@@ -231,6 +232,27 @@ Ten cabinets in the spirit of the early eighties, played by our own cast. Two co
 | Soft Landing | Thrust gently onto the green pads | Land 6 times | 42 s |
 | Flap Off | Against each other. Hammer fire to flap. The higher one wins the bump | First to 5 | 36 s |
 | Toilet Paper Riders | Against each other. Do not touch the paper. One hop over it per round | First to 3 | 44 s |
+
+## Twelve other games
+
+After stops 1, 12 and 20 of every zone, the trench swings away and you play something else entirely. Each zone has its own three, so four zones show you all twelve. **Channel hop** in the menu plays all twelve in a row. Everything that matters fits on any screen, from 4:3 to 32:9.
+
+![The twelve other games](docs/media/worlds.jpg)
+
+| Game | What you do | To win | Time |
+| --- | --- | --- | --- |
+| Sideways | A side shooter. Hold fire and collect the UP capsules | Beat the large one at the end | 46 s |
+| Leg Day | A platformer. Fire jumps. Land on heads, including your friend's | Reach the bed with fewer than 8 falls | 48 s |
+| Fatal Exception | The game pretends to crash. Shoot the blue screen apart | Break enough of it | 36 s |
+| Tower of Flippers | Pinball for two. MDG has the left flipper, LAK the right one | Climb three floors and beat the one upstairs | 50 s |
+| Swallowed | Fly through the inside of the boss without touching the walls | Find the way out with fewer than 12 bumps | 48 s |
+| Rude Street | A street brawl. Punches on the beat hurt twice. Pick things up and throw them | Teach 26 of them some manners, then a large one | 50 s |
+| No Brakes | Against each other. A race seen from behind. Fire uses what you picked up | Be ahead at the end | 40 s |
+| Round the Grannies | Eat the pearls in a round maze. The pink ones let you eat the grannies | 108 pearls | 44 s |
+| Rent Is Too High | You are the giant monsters. Hit buildings on the beat | Flatten 120 floors | 42 s |
+| Twenty Second Grudge | Against each other. Fire hits, up jumps, back blocks. A full bar brings furniture | Win more rounds | 50 s |
+| The Other Side | You are the mobs. Climb the trench and pull your old selves off the rim. Fire sprints | Drag down 10 | 42 s |
+| Nothing on TV | The channel changes every four bars | Get through 3 of 5 channels with fewer than 3 hits each | 46 s |
 
 ## Zones and level rules
 

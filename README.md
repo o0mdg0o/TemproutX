@@ -1,9 +1,9 @@
 <p align="center"><img src="docs/media/banner.jpg" alt="TemproutX: two players, one trench, no taste whatsoever" width="100%"></p>
 
-<h3 align="center">A neon tube shooter for two, built for very wide screens and very loud speakers.</h3>
+<h3 align="center">A neon tube shooter for two, built for any screen and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (184 MB, version 1.23.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (184 MB, version 1.24.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -82,6 +82,12 @@ Two come up in every zone. In industrial karaoke you now hear yourselves: TANZ! 
 
 The early eighties, replayed by our own cast. Two cabinets per zone, or all ten in a row with **Arcade** in the menu.
 
+## Twelve other games
+
+<img src="docs/media/worlds.jpg" alt="Sideways, Leg Day, Fatal Exception, Tower of Flippers, Swallowed, Rude Street, No Brakes, Nothing on TV, Round the Grannies, Rent Is Too High, Twenty Second Grudge and The Other Side" width="100%">
+
+Three times a zone, the trench swings out of the way and you are in another game for up to fifty seconds: a side shooter, a platformer, a street brawl, a kart race, a pinball tower, a fake crash, the inside of the boss. The music never stops. **Channel hop** in the menu plays all twelve in a row.
+
 ## Powers and an honest octopus
 
 <img src="docs/media/shop.jpg" alt="Picking a power and visiting Otto's shop, with a small film on every card" width="100%">
@@ -97,7 +103,10 @@ Five times a zone you each pick a power, and twice a zone Otto sells you somethi
 | **Rave, no stops** | One endless level that only gets faster |
 | **Party** | All fourteen small games in a row |
 | **Arcade** | All ten cabinets in a row |
+| **Channel hop** | All twelve other games in a row |
 | **Daily dive** | The same dive for everybody that day, one scored try |
+
+The picture fits any screen, from 4:3 laptops to 32:9 ultrawides. A wider one simply shows more scenery.
 
 Play side by side on one keyboard or with two Xbox controllers, or online from one computer to the other. One of you reads out a six-character code, the other types it. There is no game server and no account. The computer can also fly either ship.
 
