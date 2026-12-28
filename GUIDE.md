@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.34.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.35.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -106,7 +106,11 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one number that lasts twelve to twenty beats. The tune of the level fades out, the ultimate plays its own music, and the tune comes back on the beat. Each number has a style of music of its own. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
 
-There are sixty-six pairs and sixteen numbers: a cabaret with a curtain, a twister, bowling, a spin cycle in waltz time, a food chain, a train that grows, a pause, an equalizer, a glass ceiling, a kick-off, a parade, a planet, a big bang, a sawmill, an ice rink and a bubble bath.
+The two supers crash into each other and become one creature. There is one for each of the sixty-six pairs, with its own way of moving, and it strikes with one super and then with the other. It opens the ultimate alone, and then the stage fills up.
+
+![The sixty-six creatures](docs/media/fusions.jpg)
+
+The stage is one of sixteen numbers: a cabaret with a curtain, a twister, bowling, a spin cycle in waltz time, a food chain, a train that grows, a pause, an equalizer, a glass ceiling, a kick-off, a parade, a planet, a big bang, a sawmill, an ice rink and a bubble bath.
 
 <details><summary>All sixty-six names</summary>
 

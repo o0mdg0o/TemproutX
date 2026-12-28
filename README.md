@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for any screen and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (189 MB, version 1.34.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (189 MB, version 1.35.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -41,6 +41,10 @@ Kills fill a gold ring in your corner. Once it is full, it drops a gold six-side
 There are twelve of them. If you both fire the same super at once, it becomes a double. Two different ones make an ultimate, and there are sixty-six of those.
 
 <img src="docs/media/ultimates.jpg" alt="Six ultimates in play" width="100%">
+
+Each pair makes a creature of its own:
+
+<img src="docs/media/fusions.jpg" alt="The sixty-six creatures" width="100%">
 
 ## Everything breaks, and somebody is counting
 
