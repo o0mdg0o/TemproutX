@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.35.1.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.36.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -35,9 +35,11 @@ Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer c
 
 ![The screen during a level](docs/media/screen.jpg)
 
-- **Top middle:** score, shared lives, multiplier, bonus tokens and the baby fish.
-- **The road, under the score:** the twenty-two stops of the zone, each drawn in the shape of its trench. The yellow one is where you are, and it fills up as the level empties. The signs show what comes after a stop: a power to pick, a party game, an arcade game or another kind of game. The crown is the gatecrasher, the skull is the boss.
-- **In your corner:** the long bar is your sonar. Under it are your nukes, your dive and your pearls. A dim icon is not ready. The gold ring is your next super. When the sonar is full, its bar blinks and names the key, and the sonar sign pulses above your ship.
+The screen stays almost empty on purpose. What does not change does not show; what changes shows itself for a few seconds.
+
+- **Top middle:** score, shared lives and, from two up, the multiplier. Bonus tokens and the baby fish appear when they change.
+- **The road, under the score:** it unrolls at the start of a level, then folds into a thin line that fills up as the level empties. Unrolled, it shows the twenty-two stops of the zone, each drawn in the shape of its trench. The yellow one is where you are. The signs show what comes after a stop: a power to pick, a party game, an arcade game or another kind of game. The crown is the gatecrasher, the skull is the boss.
+- **In your corner:** the thin line is your sonar, the gold ring is your next super. Nukes show when you have some, the dive while it recharges, pearls when you earn them. When the sonar is full, its bar blinks and names the key, and the sonar sign pulses above your ship.
 
 ## Controls
 
@@ -285,6 +287,8 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 ## Small games
 
 Two small games come up in every zone, after stops 5 and 14. Three bonus tokens open an extra one. Party plays all fourteen in a row.
+
+Every small game, arcade cabinet and other world has its own place and its own tune, which gets heavier as the clock runs down. The screen only shows the clock, the goal and, in a duel, who is ahead.
 
 ![Hot bomb, Fishball, Town planning, Whack-a-boss, Sumo, Industrial karaoke, Duck curling and Pizza for two](docs/media/small-games-1.jpg)
 
