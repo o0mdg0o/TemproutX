@@ -3,7 +3,7 @@
 <h3 align="center">A neon tube shooter for two, built for any screen and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (214 MB, version 1.36.0)
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (214 MB, version 1.37.0)
   &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
@@ -29,6 +29,12 @@ Between levels you fall straight into the next one, never the same way twice. Ev
 <img src="docs/media/doors.jpg" alt="The twelve doors between the zones, from a brass porthole to a floppy disk shutter" width="100%">
 
 <img src="docs/media/locals.jpg" alt="The twelve locals: anchor, taxi, ember, bone fish, spark, raver, ice cube, loaded die, stapler, tin robot, clothes peg and glitch" width="100%">
+
+## Friendship, tested
+
+Throw your friend down the trench like a bowling ball. Bounce your shots off him. When you go down, haunt a creature and wreck the rest from the inside. Take the gold and be huge while he is tiny, then find out what revenge looks like.
+
+One gatecrasher never forgets you. The trench sneezes, yawns and gets hungry. The last level before a boss has three rules at once, and you choose which one follows you in. Twelve silly dares unlock a throne, a taxi or a trail of toilet paper, and every run ends with a video of the best bits.
 
 ## Supers: far too much, on demand
 

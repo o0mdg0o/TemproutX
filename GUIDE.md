@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.36.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.37.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -67,6 +67,41 @@ Your gun fires by itself. Your job is to move, dodge, leap and pick the right mo
 - **Shot on the beat:** press fire when the outer ring touches your ship. The shot is bigger, goes through everything and hits harder.
 - **Side by side:** stand next to each other and your shots fuse into wider ones with double damage.
 - **Caught:** a creature on the rim drags you down. Mash to break free, or let your partner shoot it off.
+
+## You two, and the things that happen to you
+
+New in 1.37. Most of it is for co-op.
+
+- **Throw your friend:** dive while you stand shoulder to shoulder. Your friend goes down the trench like a bowling ball, and nothing can hurt him on the way. You need about three seconds before the next throw. The computer never throws a human.
+- **Bank shots:** hit your friend while he is down in the trench. The shot splits three ways and carries on, stronger.
+- **Down, not out:** knocked down, you are a ghost. Steer into a creature, take it over and wreck the others. Your friend can still catch your bubble.
+- **Pure gold:** a rare capsule, twice a zone at most. Whoever takes it is huge for ten seconds and the other one is tiny. Then you swap.
+- **The one who comes back:** a gatecrasher on levels 6 and 17 of a zone. He runs off before you finish him, remembers it, and comes back worse. The fourth time is the last: eight pearls each and a life.
+- **The trench is alive:** on some levels it sneezes you sideways, grows teeth, or yawns until everything is slow.
+- **Three rules at once:** the last level before a zone boss has three rules. Three creatures carry them. Kill two, and the rule you leave comes with you to the boss.
+
+### Dares and the wardrobe
+
+Twelve dares unlock ships and trails. Pick them in **Wardrobe**, on the main menu. Online, your friend sees yours.
+
+| Dare | What to do | What you get |
+| --- | --- | --- |
+| Strike | Throw your friend and hit eight creatures in one go | Throne, a ship |
+| Bank shot | Twenty kills in one level with shots that bounced off your friend | Toaster, a ship |
+| Poltergeist | As a ghost, wreck five creatures from inside one | Gnome, a ship |
+| Judas | Take the gold | Gold dust, a trail |
+| Closure | Get rid of the one who keeps coming back | Taxi, a ship |
+| Feet on the ground | Finish a level without a leap or a dive | Toilet paper, a trail |
+| Goat of all time | Finish a zone boss with a goat | Goat, a ship |
+| Spotless | Five levels in a row and nobody goes down | Hearts, a trail |
+| Three rules at once | Get through the last level of a zone | Duckling, a ship |
+| Tourist | Reach the third zone | Bubbles, a trail |
+| Party animal | Win ten small games in one run | Rainbow, a trail |
+| Good friend | Catch ten bubbles in one run | Cat, a ship |
+
+### The end of a run
+
+The five best moments of a co-op run play on the last page, with absurd prizes rolling below. **Save the video** records them to one file, with music, ready to send.
 
 ## Supers
 
