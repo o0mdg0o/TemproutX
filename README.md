@@ -4,11 +4,11 @@
 
 <p align="center">
   <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (214 MB, version 1.39.0)
-  &nbsp;·&nbsp; <a href="docs/media/trailer.mp4"><b>Watch the trailer</b></a>
+  &nbsp;·&nbsp; <a href="https://youtu.be/deah7bSGf0I"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
 </p>
 
-<p align="center"><a href="docs/media/trailer.mp4"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
+<p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
 
 MDG flies the orange ray. LAK flies the cyan-green squid. Both of you share the rim of a glowing trench and shoot everything that climbs out of it, in time with dark rave and German industrial.
 
