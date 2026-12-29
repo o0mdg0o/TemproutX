@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.41.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.42.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -398,6 +398,8 @@ Each of these makes a small noise when it leaves and a very big one when it land
 ## Traps
 
 About one co-op capsule in five is a trap. It shivers a little, so you can spot it. A trap hits both players, and each player still standing at the end earns 2 pearls.
+
+Every trap has its own sound, from the snap that opens it to the sigh of relief that ends it, and you can hear which one it is without reading. Most of them also show on the ships: dark glasses for the morning after, a water pistol, a chair, flies, arrows, a TAX tag.
 
 Two capsules in a row are never both traps. Boss fights have none, and an extra life or a bonus token is always genuine.
 
