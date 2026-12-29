@@ -3,10 +3,11 @@
 <h3 align="center">A neon tube shooter for two, built for any screen and very loud speakers.</h3>
 
 <p align="center">
-  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (214 MB, version 1.39.0)
-  &nbsp;·&nbsp; <a href="https://youtu.be/deah7bSGf0I"><b>Watch the trailer</b></a>
-  &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
-  &nbsp;·&nbsp; <a href="https://ko-fi.com/o0mdg0o"><b>Support me on Ko-fi</b></a>
+  <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><img src="docs/media/button-download.svg" alt="Download for Windows" width="400"></a>
+  <a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/button-trailer.svg" alt="Watch the trailer" width="400"></a>
+  <a href="GUIDE.md"><img src="docs/media/button-guide.svg" alt="Read the field guide" width="400"></a>
+  <a href="https://ko-fi.com/o0mdg0o"><img src="docs/media/button-kofi.svg" alt="Support me on Ko-fi" width="400"></a>
+  <br><sub>Windows 10 or 11, 214 MB, version 1.39.0</sub>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
