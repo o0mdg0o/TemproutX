@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.40.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.41.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -105,7 +105,7 @@ The five best moments of a co-op run play on the last page, with absurd prizes r
 
 ## Supers
 
-Twelve weapons that are far too big for the job.
+Eighteen weapons that are far too big for the job.
 
 1. Your kills fill the gold ring in your corner. Expect about one or two supers each per level.
 2. A full ring drops a gold six-sided capsule with a pillar of light and its own fanfare. It is never a trap, and it belongs to whoever filled the ring. Your partner can only take it while you are down. If you miss it, you get 60% of the ring back.
@@ -114,11 +114,13 @@ Twelve weapons that are far too big for the job.
 
 You carry one super at a time, and the ring stays still while you hold one. Nothing can hurt you while a super runs. One super takes at most a third of a boss's health.
 
-![The icons of the twelve supers](docs/media/super-icons.jpg)
+![The icons of the first twelve supers](docs/media/super-icons.jpg)
 
 ![Wub cannon, disco ball, giant foot, chainsaw, washing machines and kaiju mode](docs/media/supers.jpg)
 
 ![Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves](docs/media/supers-2.jpg)
+
+![Orbital railgun, wormhole, kraken, lightning storm, wrecking ball and a wall of lava](docs/media/supers-3.jpg)
 
 | Super | What it does | Lasts |
 | --- | --- | --- |
@@ -134,6 +136,12 @@ You carry one super at a time, and the ring stays still while you hold one. Noth
 | Clone army | Seven more of you march in to an old German march, helmets on, then fire their muskets together | 8 s |
 | Rented shark | He hunts through the trench and eats whoever is nearest | 7 s |
 | Nobody moves | Time stops for everybody but you two. When it starts again, whoever is left is gone | 5 s |
+| Orbital railgun | One beat to find the busiest lane, one beat to cut it from the bottom to the rim. The cut stays hot | 7.5 s |
+| Wormhole | Three beats in, one beat out. What it swallows at the bottom comes back beside you and lands on the others | 7 s |
+| Kraken | Eight arms come out of the walls. Four strike on every beat, and what they crush is thrown at somebody else | 7.5 s |
+| Lightning storm | It jumps from one creature to the next, and every kill makes the next strike longer | 6.5 s |
+| Wrecking ball | It hangs on a chain behind your ship. Move, and it swings wider | 8 s |
+| Wall of lava | It leaves the rim and goes all the way down. The floor behind it stays molten | 6.8 s |
 
 If you both fire the same super at once, it becomes a double. Two wub cannons cover the whole trench. In a duel, a super also sends creatures to your rival.
 
@@ -143,13 +151,13 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one number that lasts twelve to twenty beats. The tune of the level fades out, the ultimate plays its own music, and the tune comes back on the beat. Each number has a style of music of its own. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
 
-The two supers crash into each other and become one creature. There is one for each of the sixty-six pairs, with its own way of moving, and it strikes with one super and then with the other. It opens the ultimate alone, and then the stage fills up.
+The two supers crash into each other and become one creature. There is one for each of the 153 pairs, with its own way of moving, and it strikes with one super and then with the other. It opens the ultimate alone, and then the stage fills up.
 
-![The sixty-six creatures](docs/media/fusions.jpg)
+![Sixty-six of the 153 creatures](docs/media/fusions.jpg)
 
-The stage is one of sixteen numbers: a cabaret with a curtain, a twister, bowling, a spin cycle in waltz time, a food chain, a train that grows, a pause, an equalizer, a glass ceiling, a kick-off, a parade, a planet, a big bang, a sawmill, an ice rink and a bubble bath.
+The stage is one of twenty-two numbers: a cabaret with a curtain, a twister, bowling, a spin cycle in waltz time, a food chain, a train that grows, a pause, an equalizer, a glass ceiling, a kick-off, a parade, a planet, a big bang, a sawmill, an ice rink, a bubble bath, a lightning storm, eight armed tentacles, a wrecking yard, an eruption, an orbital cut and two gates.
 
-<details><summary>All sixty-six names</summary>
+<details><summary>All 153 names</summary>
 
 | Super | Super | Ultimate |
 | --- | --- | --- |
@@ -219,14 +227,101 @@ The stage is one of sixteen numbers: a cabaret with a curtain, a twister, bowlin
 | Clone army | Rented shark | Sharks on ice |
 | Clone army | Nobody moves | Stand at ease |
 | Rented shark | Nobody moves | Frozen fish |
+| Orbital railgun | Wub cannon | Sonic guillotine |
+| Orbital railgun | Disco ball | Forty lasers |
+| Orbital railgun | Giant foot | Stomp from orbit |
+| Orbital railgun | Chainsaw | Clean cut |
+| Orbital railgun | Washing machines | Centrifuge |
+| Orbital railgun | Kaiju mode | Target acquired |
+| Orbital railgun | Night train | Rail against rail |
+| Orbital railgun | Fat lady sings | High frequency |
+| Orbital railgun | Meteor shower | Kinetic rain |
+| Orbital railgun | Clone army | Firing line |
+| Orbital railgun | Rented shark | Hunter satellite |
+| Orbital railgun | Nobody moves | In the crosshairs |
+| Orbital railgun | Wormhole | Through and through |
+| Orbital railgun | Kraken | Harpoon |
+| Orbital railgun | Lightning storm | Skyfire |
+| Orbital railgun | Wrecking ball | Bunker buster |
+| Orbital railgun | Wall of lava | Scorched earth |
+| Wormhole | Wub cannon | Event horizon |
+| Wormhole | Disco ball | Accretion disk |
+| Wormhole | Giant foot | Out of nowhere |
+| Wormhole | Chainsaw | Black hole blade |
+| Wormhole | Washing machines | Gravity well |
+| Wormhole | Kaiju mode | It came through |
+| Wormhole | Night train | Tunnel vision |
+| Wormhole | Fat lady sings | Void choir |
+| Wormhole | Meteor shower | Meteor gate |
+| Wormhole | Clone army | Reinforcements |
+| Wormhole | Rented shark | The hole bites back |
+| Wormhole | Nobody moves | End of time |
+| Wormhole | Kraken | From the other side |
+| Wormhole | Lightning storm | Ion storm |
+| Wormhole | Wrecking ball | Slingshot |
+| Wormhole | Wall of lava | Gate to the core |
+| Kraken | Wub cannon | Abyssal bass |
+| Kraken | Disco ball | Deep lights |
+| Kraken | Giant foot | Crush depth |
+| Kraken | Chainsaw | Eight chainsaws |
+| Kraken | Washing machines | Whirlpool |
+| Kraken | Kaiju mode | Clash of giants |
+| Kraken | Night train | Dragged under |
+| Kraken | Fat lady sings | Siren song |
+| Kraken | Meteor shower | Fists of stone |
+| Kraken | Clone army | Crushing grip |
+| Kraken | Rented shark | Apex predators |
+| Kraken | Nobody moves | Dead calm |
+| Kraken | Lightning storm | Live wires |
+| Kraken | Wrecking ball | Eight wrecking balls |
+| Kraken | Wall of lava | Boiling sea |
+| Lightning storm | Wub cannon | High voltage |
+| Lightning storm | Disco ball | Plasma ball |
+| Lightning storm | Giant foot | Thunderclap |
+| Lightning storm | Chainsaw | Chain reaction |
+| Lightning storm | Washing machines | Short circuit |
+| Lightning storm | Kaiju mode | Storm king |
+| Lightning storm | Night train | Third rail |
+| Lightning storm | Fat lady sings | Voice of thunder |
+| Lightning storm | Meteor shower | Wrath |
+| Lightning storm | Clone army | Electric fence |
+| Lightning storm | Rented shark | Electric jaws |
+| Lightning storm | Nobody moves | Frozen lightning |
+| Lightning storm | Wrecking ball | Lightning rod |
+| Lightning storm | Wall of lava | Dirty thunderstorm |
+| Wrecking ball | Wub cannon | The drop |
+| Wrecking ball | Disco ball | Heavy mirror |
+| Wrecking ball | Giant foot | Heavy step |
+| Wrecking ball | Chainsaw | Demolition crew |
+| Wrecking ball | Washing machines | Heavy load |
+| Wrecking ball | Kaiju mode | Siege breaker |
+| Wrecking ball | Night train | Head-on |
+| Wrecking ball | Fat lady sings | The last note |
+| Wrecking ball | Meteor shower | Orbital wrecking |
+| Wrecking ball | Clone army | Breach team |
+| Wrecking ball | Rented shark | Bone crusher |
+| Wrecking ball | Nobody moves | Suspended sentence |
+| Wrecking ball | Wall of lava | Molten core |
+| Wall of lava | Wub cannon | Tectonic bass |
+| Wall of lava | Disco ball | Solar flare |
+| Wall of lava | Giant foot | Walk on fire |
+| Wall of lava | Chainsaw | Hot blade |
+| Wall of lava | Washing machines | Meltdown |
+| Wall of lava | Kaiju mode | Lava titan |
+| Wall of lava | Night train | Fire line |
+| Wall of lava | Fat lady sings | Inferno |
+| Wall of lava | Meteor shower | A row of volcanoes |
+| Wall of lava | Clone army | Burning front |
+| Wall of lava | Rented shark | Jaws of fire |
+| Wall of lava | Nobody moves | Obsidian |
 
 </details>
 
 ## Capsules
 
-There are 41 capsules. Every run deals them in its own order, and none comes back before you have been offered all the others. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
+There are 49 capsules. Every run deals them in its own order, and none comes back before you have been offered all the others. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
 
-![The 41 capsules with their names and colors](docs/media/caps.jpg)
+![The first 41 capsules with their names and colors](docs/media/caps.jpg)
 
 ### Weapons and help
 
@@ -246,6 +341,14 @@ There are 41 capsules. Every run deals them in its own order, and none comes bac
 | Ricochet | Bullets bounce to the lanes next door | 12 s |
 | Two buzz saws | Two blades circle you and shred what they touch | 11 s |
 | Six mines | Six mines appear in front of you both and wait | Until hit |
+| Minigun | The longer you fire, the faster it gets. After about five seconds it overheats and blows away everything around you, then starts again | 13 s |
+| Dash blade | Change lanes, and the ship cuts everything it crosses | 12 s |
+| Laser relay | A beam links the two ships and burns whatever passes between them. Alone, it reaches the far side | 12 s |
+| Chain reaction | Every kill explodes, and can set off the next one | 10 s |
+| Vampire | Thirty kills without a scratch are worth one life | 20 s |
+| Turret | Stays on the lane where you took it and holds it alone | 15 s |
+| Counter | Enemy shots go back down the trench. Move into one, or press Fire just before it lands, and it goes back ten times stronger | 13 s |
+| Big shell | A ring fills round your ship in two beats, even while the gun fires by itself. When it is full, press Fire: the shell crosses the whole trench | 15 s |
 | Deep freeze | Everybody stops, and one bullet breaks them | 3 s |
 | Drum solo | Every beat clears the lanes around you | 9 s |
 | Magnet | Creatures drift into your lane | 8 s |

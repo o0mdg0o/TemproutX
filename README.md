@@ -7,7 +7,7 @@
   <a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/button-trailer.svg" alt="Watch the trailer" width="400"></a>
   <a href="GUIDE.md"><img src="docs/media/button-guide.svg" alt="Read the field guide" width="400"></a>
   <a href="https://ko-fi.com/o0mdg0o"><img src="docs/media/button-kofi.svg" alt="Support me on Ko-fi" width="400"></a>
-  <br><sub>Windows 10 or 11, 214 MB, version 1.40.0</sub>
+  <br><sub>Windows 10 or 11, 217 MB, version 1.41.0</sub>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
@@ -46,13 +46,15 @@ Kills fill a gold ring in your corner. Once it is full, it drops a gold six-side
 
 <img src="docs/media/supers-2.jpg" alt="Night train, Fat lady sings, Meteor shower, Clone army, Rented shark and Nobody moves" width="100%">
 
-There are twelve of them. If you both fire the same super at once, it becomes a double. Two different ones make an ultimate, and there are sixty-six of those.
+<img src="docs/media/supers-3.jpg" alt="Orbital railgun, wormhole, kraken, lightning storm, wrecking ball and a wall of lava" width="100%">
+
+There are eighteen of them. If you both fire the same super at once, it becomes a double. Two different ones make an ultimate, and there are 153 of those.
 
 <img src="docs/media/ultimates.jpg" alt="Six ultimates in play" width="100%">
 
-Each pair makes a creature of its own:
+Each pair makes a creature of its own. Here are the first sixty-six:
 
-<img src="docs/media/fusions.jpg" alt="The sixty-six creatures" width="100%">
+<img src="docs/media/fusions.jpg" alt="Sixty-six of the 153 creatures" width="100%">
 
 ## Everything breaks, and somebody is counting
 
@@ -68,7 +70,7 @@ The new neighbors include a boulder that flattens its friends, a bus with twelve
 
 <img src="docs/media/silly.jpg" alt="Goat missiles, raining cows, chickens, a piano, a cat, a pig, a toilet, a gnome, a baguette, a telephone and a sausage dog" width="100%">
 
-There are 41 capsules, including goats that bleat when they leave and scream when they arrive. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
+There are 49 capsules, including goats that bleat when they leave and scream when they arrive. About one in five in co-op is one of 16 traps, and it shivers a little before it ruins your day.
 
 <img src="docs/media/traps.jpg" alt="Dumb mode, potatoes, upside down, 1984, the diet, the mother-in-law, ads and the elastic" width="100%">
 
