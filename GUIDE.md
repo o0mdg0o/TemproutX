@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.42.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.43.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -108,11 +108,11 @@ The five best moments of a co-op run play on the last page, with absurd prizes r
 Eighteen weapons that are far too big for the job.
 
 1. Your kills fill the gold ring in your corner. Expect about one or two supers each per level.
-2. A full ring drops a gold six-sided capsule with a pillar of light and its own fanfare. It is never a trap, and it belongs to whoever filled the ring. Your partner can only take it while you are down. If you miss it, you get 60% of the ring back.
-3. It waits in your corner until you press the super button. You use it once, then it is gone.
-4. If you do not want it, throw it away. You get a quarter of the ring back.
+2. A full ring drops a gold six-sided capsule with a pillar of light and its own fanfare. It is never a trap, and the first of you to touch it gets it. If nobody does, you keep 60% of the ring.
+3. It waits in your corner until you press the super button, but it only fires once your own ring is full. Take one that your partner earned and it stays locked while your ring fills. Firing empties the ring. If your partner took yours, your ring stays full and another capsule comes a little later.
+4. If you do not want it, throw it away. From a full ring you keep a quarter.
 
-You carry one super at a time, and the ring stays still while you hold one. Nothing can hurt you while a super runs. One super takes at most a third of a boss's health.
+You carry one super at a time. A computer partner leaves your capsule alone, unless you are down or already carry one. Nothing can hurt you while a super runs. One super takes at most a third of a boss's health.
 
 ![The icons of the first twelve supers](docs/media/super-icons.jpg)
 
