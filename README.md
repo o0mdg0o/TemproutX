@@ -6,6 +6,7 @@
   <a href="https://github.com/o0mdg0o/TemproutX/raw/main/TemproutX.exe"><b>Download for Windows</b></a> (214 MB, version 1.39.0)
   &nbsp;·&nbsp; <a href="https://youtu.be/deah7bSGf0I"><b>Watch the trailer</b></a>
   &nbsp;·&nbsp; <a href="GUIDE.md"><b>Read the field guide</b></a>
+  &nbsp;·&nbsp; <a href="https://ko-fi.com/o0mdg0o"><b>Support me on Ko-fi</b></a>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
