@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.44.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.45.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -545,6 +545,25 @@ Eighteen outlines are plain daft: a rubber duck, a fish, a banana, a mustache, a
 ### Forks
 
 After stops 2, 6, 13 and 17 of a zone, the road splits while you fall. The green side makes the next level easy, with a third fewer creatures. The red side makes it hard, with a fifth more creatures, but every pearl you earn counts double. Pearls are what you pay with in the shop. If you disagree, it is the hard one.
+
+### Things that happen
+New in 1.45. On more than half of the ordinary levels, something barges into the trench on the first beat of a bar. There is nothing to learn, no button and no gauge: shoot it, or watch. The game never picks two at once, and you see all nine before one comes back.
+
+![Dominoes, a goat full of candy, a glutton, a stampede, a rubber glove and a flush](docs/media/happenings.jpg)
+
+| What | What happens |
+| --- | --- |
+| Tank trucks | Three of them drive up through the crowd. Hit one and the flame runs to the next |
+| Dominoes | Thirty of them, from the rim to the bottom. Hit one and the row goes down in time, faster and faster, then blows up |
+| Goat full of candy | It hangs from a rope and swings harder with every hit. When it bursts, the candy rains on everybody. Three pearls each |
+| The glutton | He eats the others and swells. The longer you wait, the bigger the bang |
+| Gang war | Red against blue, with bats. It has nothing to do with you |
+| Illegal party | A sound system at the bottom, with a crowd around it. Shoot the DJ and everybody runs into everybody |
+| Stampede | The ground shakes, then two hundred cows come up the trench. They avoid you, just |
+| The glove | A very large rubber glove grabs a handful of creatures, shakes them and throws them at the far wall. Three times |
+| The flush | Somebody pulls the chain. Everybody goes down the drain, and the drain gives them back |
+
+On most levels there is a tenth. When a single creature is left, a light comes on above it and it realizes. Whoever shoots it gets an explosion that is out of all proportion. If nobody does, a cow lands on it.
 
 ## Creatures and bosses
 

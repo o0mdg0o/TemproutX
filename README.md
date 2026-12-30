@@ -7,7 +7,7 @@
   <a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/button-trailer.svg" alt="Watch the trailer" width="400"></a>
   <a href="GUIDE.md"><img src="docs/media/button-guide.svg" alt="Read the field guide" width="400"></a>
   <a href="https://ko-fi.com/o0mdg0o"><img src="docs/media/button-kofi.svg" alt="Support me on Ko-fi" width="400"></a>
-  <br><sub>Windows 10 or 11, 218 MB, version 1.44.0</sub>
+  <br><sub>Windows 10 or 11, 220 MB, version 1.45.0</sub>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
@@ -38,9 +38,15 @@ Throw your friend down the trench like a bowling ball. Bounce your shots off him
 
 One gatecrasher never forgets you. The trench sneezes, yawns and gets hungry. The last level before a boss has three rules at once, and you choose which one follows you in. Twelve silly dares unlock a throne, a taxi or a trail of toilet paper, and every run ends with a video of the best bits.
 
+## Things happen
+
+Once a level, something barges in. Thirty dominoes fall in time with the music. Two hundred cows want to get past. A rubber glove comes out of the drain and takes a handful. Somebody pulls the chain. There is nothing to learn: shoot, or watch.
+
+<img src="docs/media/happenings.jpg" alt="Dominoes, a goat full of candy, a glutton, a stampede, a rubber glove and a flush" width="100%">
+
 ## Supers: far too much, on demand
 
-Kills fill a gold ring in your corner. Once it is full, it drops a gold six-sided capsule under a pillar of light. It belongs to whoever filled the ring. Catch it and keep it for the right moment: one button sets it off, once. Another button throws it away and gives back a quarter of the ring.
+Kills fill a gold ring in your corner. Once it is full, it drops a gold six-sided capsule under a pillar of light. The first of you to touch it gets it. Keep it for the right moment: once your own ring is full, one button sets it off, once. Another button throws it away and gives back a quarter of the ring.
 
 <img src="docs/media/supers.jpg" alt="Wub cannon, orbital disco ball, giant foot, chainsaw, rain of washing machines and kaiju mode" width="100%">
 
