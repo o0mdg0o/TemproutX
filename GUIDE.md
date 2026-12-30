@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.47.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.48.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -320,7 +320,7 @@ The stage is one of twenty-two numbers: a cabaret with a curtain, a twister, bow
 
 ## Capsules
 
-There are 49 capsules. Every run deals them in its own order, and none comes back before you have been offered all the others. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
+There are 49 capsules. What falls next is drawn at random from the ones you have not seen for the longest time, and supers and traps work the same way. They drop from kills, drift towards the rim and work as soon as you touch them. Each one also adds a tenth of a sonar charge. Every capsule has its own icon, which floats above it in the trench and stays in your corner with the seconds left. Each one also has its own sound, cut from a real recording.
 
 ![The first 41 capsules with their names and colors](docs/media/caps.jpg)
 
