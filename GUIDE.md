@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.46.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.47.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -18,6 +18,7 @@ A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone bo
 | Party | All fourteen small games in a row, about five minutes | After the last game |
 | Arcade | All ten cabinets in a row, about six minutes | After the last cabinet |
 | Channel hop | All twelve other games in a row, about eight minutes | After the last channel |
+| Best of | Ten short levels out of ten zones, a gatecrasher, three other games and a zone boss. No shop, no waiting. Something new on your ship after every level, and a different deal every time | About fifteen minutes, or no lives left |
 | Daily dive | The same dive for everybody that day, one scored try | No lives left |
 
 Co-op starts with 5 lives on Calm, 3 on Normal and 1 on Crushing. The computer can fly either ship.
@@ -564,6 +565,24 @@ New in 1.45. On more than half of the ordinary levels, something barges into the
 | The flush | Somebody pulls the chain. Everybody goes down the drain, and the drain gives them back |
 
 On most levels there is a tenth. When a single creature is left, a light comes on above it and it realizes. Whoever shoots it gets an explosion that is out of all proportion. If nobody does, a cow lands on it.
+
+#### Everything answers everything
+
+What you carry and what is going on may have something to do with each other. A super, a capsule or a friend in the wrong place can change what an event does. The game sometimes slips the right tool to you just in time. We are not going to list them. Water and lightning is a good place to start.
+
+#### The shape of a level
+
+Every level now breathes in 32 beats: a few quiet seconds, a climb, a held breath, then everything arrives on the drop. A level holds as many creatures and lasts about as long as before.
+
+#### One each
+
+Four times in a zone, both of you get a gold super at the same moment, with full rings. Fire them together and you have an ultimate.
+
+#### The finale
+
+When a zone boss is down to his last third, everybody you met on the way comes back to help. The herd runs him over, the glove slaps him and the dominoes fall on his head. He cannot leave before the end, and the last shot is yours.
+
+![The herd, the slap and the dominoes against a zone boss](docs/media/finale.jpg)
 
 ## Creatures and bosses
 

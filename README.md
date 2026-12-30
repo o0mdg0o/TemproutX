@@ -7,7 +7,7 @@
   <a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/button-trailer.svg" alt="Watch the trailer" width="400"></a>
   <a href="GUIDE.md"><img src="docs/media/button-guide.svg" alt="Read the field guide" width="400"></a>
   <a href="https://ko-fi.com/o0mdg0o"><img src="docs/media/button-kofi.svg" alt="Support me on Ko-fi" width="400"></a>
-  <br><sub>Windows 10 or 11, 220 MB, version 1.46.0</sub>
+  <br><sub>Windows 10 or 11, 220 MB, version 1.47.0</sub>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
@@ -126,6 +126,7 @@ Five times a zone you each pick a power, and twice a zone Otto sells you somethi
 | **Party** | All fourteen small games in a row |
 | **Arcade** | All ten cabinets in a row |
 | **Channel hop** | All twelve other games in a row |
+| **Best of** | About fifteen minutes with only the good parts: ten short levels, three other games, a gatecrasher and a zone boss. Different every time |
 | **Daily dive** | The same dive for everybody that day, one scored try |
 
 The picture fits any screen, from 4:3 laptops to 32:9 ultrawides. A wider one simply shows more scenery.
