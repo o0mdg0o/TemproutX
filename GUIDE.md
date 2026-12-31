@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.48.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.49.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -148,15 +148,36 @@ If you both fire the same super at once, it becomes a double. Two wub cannons co
 
 ### Two different supers make an ultimate
 
-![Six of the ultimates, seen in play](docs/media/ultimates.jpg)
+![Eight of the ultimates, seen in play](docs/media/ultimates.jpg)
 
-When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The two become one number that lasts twelve to twenty beats. The tune of the level fades out, the ultimate plays its own music, and the tune comes back on the beat. Each number has a style of music of its own. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
+When each of you holds a different super, both gauges pulse and show the name of the ultimate. Fire one, then fire the other while the first is still running. The ultimate lasts twelve to twenty beats and has its own music. Nothing can hurt you while it runs, and it takes up to half of a boss's health. If the computer flies with you, it holds on to its super for a while and joins in when you fire yours.
 
-The two supers crash into each other and become one creature. There is one for each of the 153 pairs, with its own way of moving, and it strikes with one super and then with the other. It opens the ultimate alone, and then the stage fills up.
+**The second super uses the first one.** Fire the train, then the foot, and the foot kicks the train down the trench. Fire the foot, then the train, and the train delivers feet. That makes 306 of them, so the order matters.
 
-![Sixty-six of the 153 creatures](docs/media/fusions.jpg)
+You both steer. The hand goes where the second player stands, and the thing where the first one does.
 
-The stage is one of twenty-two numbers: a cabaret with a curtain, a twister, bowling, a spin cycle in waltz time, a food chain, a train that grows, a pause, an equalizer, a glass ceiling, a kick-off, a parade, a planet, a big bang, a sawmill, an ice rink, a bubble bath, a lightning storm, eight armed tentacles, a wrecking yard, an eruption, an orbital cut and two gates.
+| Fired second | What it does with the other one |
+| --- | --- |
+| Giant foot | Kicks it to the bottom, five times |
+| Kaiju mode | Uses it as a club, then throws it |
+| Wrecking ball | Swings with it, both on the same chain |
+| Orbital railgun | Drops it from orbit |
+| Kraken | Holds one in each of its eight arms |
+| Wormhole | Lets it fall through the same hole again and again, faster |
+| Lightning storm | Charges it until it is full |
+| Wall of lava | Spits it out of a volcano |
+| Meteor shower | Makes it rain |
+| Chainsaw | Cuts it in two, then four, then eight, then sixteen |
+| Washing machines | Spins it with the door open |
+| Night train | Delivers it, one wagon at a time |
+| Rented shark | Goes hunting with it on its back |
+| Clone army | Throws eight of them, by the numbers |
+| Wub cannon | Fires it with the bass and catches it again |
+| Fat lady sings | Makes it swell until it bursts |
+| Disco ball | Turns whoever the light touches into one |
+| Nobody moves | Stops time while you draw a line with it, then lets it go |
+
+Where it lands, the first super does what it is good at: the train runs both ways round, the lava stays hot, the kraken grabs the six nearest, the lightning jumps from one to the next.
 
 <details><summary>All 153 names</summary>
 
@@ -173,21 +194,21 @@ The stage is one of twenty-two numbers: a cabaret with a curtain, a twister, bow
 | Wub cannon | Clone army | Wall of sound |
 | Wub cannon | Rented shark | Bass fishing |
 | Wub cannon | Nobody moves | The big bang |
-| Disco ball | Giant foot | Dance floor killer |
-| Disco ball | Chainsaw | Cutting shapes |
-| Disco ball | Washing machines | Rinse and repeat |
+| Disco ball | Giant foot | Disco underfoot |
+| Disco ball | Chainsaw | Cutting the lights |
+| Disco ball | Washing machines | Glitter cycle |
 | Disco ball | Kaiju mode | King pin |
-| Disco ball | Night train | The funk express |
-| Disco ball | Fat lady sings | Phantom of the disco |
-| Disco ball | Meteor shower | Saturn night fever |
-| Disco ball | Clone army | Military two-step |
-| Disco ball | Rented shark | Shark night fever |
-| Disco ball | Nobody moves | Freeze dance |
+| Disco ball | Night train | Last train to disco |
+| Disco ball | Fat lady sings | Shattered light |
+| Disco ball | Meteor shower | Saturn falls |
+| Disco ball | Clone army | Laser battalion |
+| Disco ball | Rented shark | Shark with lasers |
+| Disco ball | Nobody moves | Lights out |
 | Giant foot | Chainsaw | Emergency pedicure |
 | Giant foot | Washing machines | Sock eater |
 | Giant foot | Kaiju mode | Lizard over the bar |
 | Giant foot | Night train | Mind the gap |
-| Giant foot | Fat lady sings | The can-can |
+| Giant foot | Fat lady sings | Kicked off stage |
 | Giant foot | Meteor shower | One giant leap |
 | Giant foot | Clone army | Boots on the ground |
 | Giant foot | Rented shark | Foot in mouth |
@@ -208,7 +229,7 @@ The stage is one of twenty-two numbers: a cabaret with a curtain, a twister, bow
 | Washing machines | Rented shark | Shark in the drum |
 | Washing machines | Nobody moves | Eternal tumble dry |
 | Kaiju mode | Night train | Commuter crush |
-| Kaiju mode | Fat lady sings | The lady and the lizard |
+| Kaiju mode | Fat lady sings | The lizard and the microphone |
 | Kaiju mode | Meteor shower | Extinction day |
 | Kaiju mode | Clone army | The army is useless |
 | Kaiju mode | Rented shark | Food chain |
@@ -219,13 +240,13 @@ The stage is one of twenty-two numbers: a cabaret with a curtain, a twister, bow
 | Night train | Rented shark | Shark on rails |
 | Night train | Nobody moves | Delayed forever |
 | Fat lady sings | Meteor shower | She brought the house down |
-| Fat lady sings | Clone army | Battle hymn |
-| Fat lady sings | Rented shark | Shark, the musical |
+| Fat lady sings | Clone army | Battle cry |
+| Fat lady sings | Rented shark | Shark versus soprano |
 | Fat lady sings | Nobody moves | Hold that note |
-| Meteor shower | Clone army | Orbital parade |
+| Meteor shower | Clone army | Air drop |
 | Meteor shower | Rented shark | Shark shower |
 | Meteor shower | Nobody moves | End of days |
-| Clone army | Rented shark | Sharks on ice |
+| Clone army | Rented shark | Shark division |
 | Clone army | Nobody moves | Stand at ease |
 | Rented shark | Nobody moves | Frozen fish |
 | Orbital railgun | Wub cannon | Sonic guillotine |
@@ -419,7 +440,7 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 | Joined at the hip | An elastic pulls you back together | 6.5 s |
 | The diet | Stand still and you swell, slow down and fire less. Keep moving | 7 s |
 | A word from our sponsors | Video ads hang in the trench and stop your bullets. Shoot them until the red line is full to skip them | 7 s |
-| Your mother-in-law | She follows you, nags, cuts your fire and takes pearls | 7 s |
+| Your mother-in-law | She follows you, knocks, has notes, cuts your fire and takes pearls | 7 s |
 | Return to sender | Your bullets come back. Leap over them | 6 s |
 | It is 1984 | Big green pixels and beeping music | 6.5 s |
 | Tax inspection | Every shot costs points | 6 s |

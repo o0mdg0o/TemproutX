@@ -7,7 +7,7 @@
   <a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/button-trailer.svg" alt="Watch the trailer" width="400"></a>
   <a href="GUIDE.md"><img src="docs/media/button-guide.svg" alt="Read the field guide" width="400"></a>
   <a href="https://ko-fi.com/o0mdg0o"><img src="docs/media/button-kofi.svg" alt="Support me on Ko-fi" width="400"></a>
-  <br><sub>Windows 10 or 11, 220 MB, version 1.48.0</sub>
+  <br><sub>Windows 10 or 11, 220 MB, version 1.49.0</sub>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
@@ -54,13 +54,9 @@ Kills fill a gold ring in your corner. Once it is full, it drops a gold six-side
 
 <img src="docs/media/supers-3.jpg" alt="Orbital railgun, wormhole, kraken, lightning storm, wrecking ball and a wall of lava" width="100%">
 
-There are eighteen of them. If you both fire the same super at once, it becomes a double. Two different ones make an ultimate, and there are 153 of those.
+There are eighteen of them. If you both fire the same super at once, it becomes a double. Two different ones make an ultimate: the second one uses the first one. The foot kicks the train, the train delivers the foot. There are 306 of those.
 
-<img src="docs/media/ultimates.jpg" alt="Six ultimates in play" width="100%">
-
-Each pair makes a creature of its own. Here are the first sixty-six:
-
-<img src="docs/media/fusions.jpg" alt="Sixty-six of the 153 creatures" width="100%">
+<img src="docs/media/ultimates.jpg" alt="Eight ultimates in play" width="100%">
 
 ## Everything breaks, and somebody is counting
 
