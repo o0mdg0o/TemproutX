@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.50.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.51.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -429,7 +429,7 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 
 | Trap | What happens | Lasts |
 | --- | --- | --- |
-| Dumb mode | Everything runs at under half speed, with googly eyes and stupid music | 6 s |
+| Dumb mode | Everything runs at under half speed, with googly eyes, and the music sounds like it is under a pillow | 6 s |
 | You are a potato | You both become slow potatoes | 6 s |
 | Upside down | The trench hangs the wrong way up | 6 s |
 | You smell delicious | Every creature turns towards you | 6 s |
@@ -442,7 +442,7 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 | A word from our sponsors | Video ads hang in the trench and stop your bullets. Shoot them until the red line is full to skip them | 7 s |
 | Your mother-in-law | She follows you, knocks, has notes, cuts your fire and takes pearls | 7 s |
 | Return to sender | Your bullets come back. Leap over them | 6 s |
-| It is 1984 | Big green pixels and beeping music | 6.5 s |
+| It is 1984 | Big green pixels, and the music comes out of a small radio | 6.5 s |
 | Tax inspection | Every shot costs points | 6 s |
 | The morning after | The view sways, the ships drift and the music is muffled | 6.5 s |
 
