@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.53.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.54.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -569,7 +569,7 @@ Eighteen outlines are plain daft: a rubber duck, a fish, a banana, a mustache, a
 After stops 2, 6, 13 and 17 of a zone, the road splits while you fall. The green side makes the next level easy, with a third fewer creatures. The red side makes it hard, with a fifth more creatures, but every pearl you earn counts double. Pearls are what you pay with in the shop. If you disagree, it is the hard one.
 
 ### Things that happen
-New in 1.45. On more than half of the ordinary levels, something barges into the trench on the first beat of a bar. There is nothing to learn, no button and no gauge: shoot it, or watch. The game never picks two at once, and you see all nine before one comes back.
+New in 1.45. On more than half of the ordinary levels, something barges into the trench on the first beat of a bar. There is nothing to learn, no button and no gauge: shoot it, or watch. The game never picks two at once, and you see all ten before one comes back.
 
 ![Dominoes, a goat full of candy, a glutton, a stampede, a rubber glove and a flush](docs/media/happenings.jpg)
 
@@ -584,8 +584,22 @@ New in 1.45. On more than half of the ordinary levels, something barges into the
 | Stampede | The ground shakes, then two hundred cows come up the trench. They avoid you, just |
 | The glove | A very large rubber glove grabs a handful of creatures, shakes them and throws them at the far wall. Three times |
 | The flush | Somebody pulls the chain. Everybody goes down the drain, and the drain gives them back |
+| The tide | On the drop, two hundred very small fish come up in five blocks. One touch kills, it is catching, and they go off in time with the music |
 
-On most levels there is a tenth. When a single creature is left, a light comes on above it and it realizes. Whoever shoots it gets an explosion that is out of all proportion. If nobody does, a cow lands on it.
+On some levels there is one more. When a single creature is left, a light comes on above it and it realizes. Whoever shoots it gets an explosion that is out of all proportion. If nobody does, a cow lands on it.
+
+#### Nobody stays calm
+
+New in 1.54. Still nothing to learn and no button.
+
+![The tide, the trench that writhes, the floor that gives way and a boss with a stolen washing machine](docs/media/calm.jpg)
+
+- **Panic:** they see a super coming. They jump, turn round, run for the bottom, trip over each other and end up in a heap, which is where it finds them. Each super has its own safe distance.
+- **Flying bodies:** hit hard enough, a creature does not fall apart. It leaves, tumbling, and knocks down whoever is in the way. Four with one body is a strike.
+- **Quarrels:** two of them pull at the same capsule and hold it back until you shoot one. One hides behind another, and looks silly when his shield is gone. One has forgotten something and runs back down into the others.
+- **The trench writhes:** on some of the drops the trench twists like a corkscrew or cracks like a whip. The rim you ride on never moves, and your shots still follow their lane.
+- **The floor gives way:** on about half of the levels, the last ones come in together and the trench comes apart under them, from the bottom up, in time. They look down first.
+- **The boss steals a super:** past a third of his life he grabs a gold capsule and holds it over his head. It is one of the five he should have left alone. Then he gives it back, and it is yours.
 
 #### Everything answers everything
 
