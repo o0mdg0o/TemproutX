@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.49.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.50.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -137,7 +137,7 @@ You carry one super at a time. A computer partner leaves your capsule alone, unl
 | Clone army | Seven more of you march in to an old German march, helmets on, then fire their muskets together | 8 s |
 | Rented shark | He hunts through the trench and eats whoever is nearest | 7 s |
 | Nobody moves | Time stops for everybody but you two. When it starts again, whoever is left is gone | 5 s |
-| Orbital railgun | One beat to find the busiest lane, one beat to cut it from the bottom to the rim. The cut stays hot | 7.5 s |
+| Orbital railgun | One beam that never goes out. It glides up and down the trench, leans over to wherever the crowd is, and what it has touched stays hot | 7.5 s |
 | Wormhole | Three beats in, one beat out. What it swallows at the bottom comes back beside you and lands on the others | 7 s |
 | Kraken | Eight arms come out of the walls. Four strike on every beat, and what they crush is thrown at somebody else | 7.5 s |
 | Lightning storm | It jumps from one creature to the next, and every kill makes the next strike longer | 6.5 s |
