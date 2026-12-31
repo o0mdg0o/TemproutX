@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.54.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.55.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -590,8 +590,6 @@ On some levels there is one more. When a single creature is left, a light comes 
 
 #### Nobody stays calm
 
-New in 1.54. Still nothing to learn and no button.
-
 ![The tide, the trench that writhes, the floor that gives way and a boss with a stolen washing machine](docs/media/calm.jpg)
 
 - **Panic:** they see a super coming. They jump, turn round, run for the bottom, trip over each other and end up in a heap, which is where it finds them. Each super has its own safe distance.
@@ -615,7 +613,7 @@ Four times in a zone, both of you get a gold super at the same moment, with full
 
 #### The finale
 
-When a zone boss is down to his last third, everybody you met on the way comes back to help. The herd runs him over, the glove slaps him and the dominoes fall on his head. He cannot leave before the end, and the last shot is yours.
+When a zone boss is down to 30%, everybody you met on the way comes back to help. The herd runs him over, the glove slaps him and the dominoes fall on his head. He cannot leave before the end, and the last shot is yours.
 
 ![The herd, the slap and the dominoes against a zone boss](docs/media/finale.jpg)
 
@@ -690,22 +688,38 @@ Mini-bosses are ordinary creatures with a crown and a name, such as Big Kevin or
 
 ![The six bosses of the later zones](docs/media/bosses-2.jpg)
 
-Each boss has its own arena, its own record and its own way of being opened. While a boss is shut, bullets bounce off and big blows only do a third of their damage. The yellow line under its name tells you what to do. When it turns green, shoot. At two thirds and at one third of its health, it gets worse and leaves you a capsule.
+#### First on the trench, then without it
 
-| Boss | Arena | How to win |
-| --- | --- | --- |
-| Gary, party angler | The Last Lamp | He fights in the dark. Break his lamp, then hit him while he is blinded |
-| Auntie Medusa, in curlers | Salon Medusa | Six curlers circle her head. Shoot them all off. Leap when she looks at you |
-| Cool Uncle Kraken | The Broken Hull | Shoot his five arms back down their lanes. Every arm that lets go hurts him. With no arms left, he is open |
-| The Baron, freshly waxed | The Racetrack | His shell sends bullets back. Leap over him while he rolls, and shoot when he is dizzy |
-| Granny Pincers, still knitting | The Loom | She ties the two of you together. Get as far apart as you can until the wool snaps |
-| His Majesty the Woodlouse | The Royal Dance Floor | Only shots fired from the gold lanes count. The next gold lanes flash white, and the rest of the floor burns |
-| Madame Brie, past her date | The Cheese Cellar | She melts into pieces that climb. Shoot them before they get out, or they heal her |
-| Lucky Lou, never pays | Three Reels | One reel per valley. Your bullet stops it. Three of a kind is the jackpot, two is a small win |
-| Sandra 3000, paper jam | The Copy Room | She copies herself and shuffles. Follow the original. Shooting a copy jams the paper, in your direction |
-| Jack, too big for his box | Inside the Box | Eight clicks with the lid shut, then he pops out near you. Leap, then hit him with everything |
-| Big Bertha, spin cycle | The Drum | She spins you round. When the door opens, bullets only tickle: dive into her |
-| Floppy Phil, 1.44 MB of rage | Track Zero | Shoot through the green gap in his firewall, and follow it. He wipes the floor in four sectors, in the order they light up |
+New in 1.55. For the first fifteen seconds or so you fight on the trench. Then, on the beat, the boss has had enough and tears it out. From there you fly anywhere on the screen, and so does he. The buttons do not change:
+
+- **Move:** the stick flies the ship. It aims and shoots at him by itself.
+- **Leap:** a dodge.
+- **Dive:** you charge into him.
+- **Sonar, nuke, capsules and supers:** they all work, and each of the 18 supers has a version made for the open.
+- **Ultimates:** two different supers at once bring the trench back under him for as long as they last. Then he tears it out again.
+
+Red means danger, and it shows about two beats before it hurts. If one of you goes down, the other flies into the bubble. At 63% and 46% of his health he gets worse and drops a capsule and, if one of you has none, a super. At 30%, everybody you met on the way comes back to help. After that he is wide open, and the last shot is yours. When he goes, the pieces of the trench come home.
+
+![Gary, Medusa, Kraken, the Baron, Granny and the Woodlouse, without the trench](docs/media/open-1.jpg)
+
+![Madame Brie, Lucky Lou, Sandra, Jack, Bertha and Phil, without the trench](docs/media/open-2.jpg)
+
+| Boss | Arena | On the trench | In the open |
+| --- | --- | --- | --- |
+| Gary, party angler | The Last Lamp | Break his lamp, then hit him while he is blinded | Black water. Your shots are the only light, and he bites from the edge of the screen. Break his lamp to turn the lights on |
+| Auntie Medusa, in curlers | Salon Medusa | Shoot off her six curlers. Leap when she looks at you | Six long hairs. Orange follows MDG, green follows LAK. Cross over until three pairs are knotted |
+| Cool Uncle Kraken | The Broken Hull | Shoot his five arms back down their lanes | He swings pieces of your trench. Shoot his elbows, and each piece lands on his own head |
+| The Baron, freshly waxed | The Racetrack | Leap over him while he rolls, shoot when he is dizzy | Your shots push him. Four hits against the walls crack his shell |
+| Granny Pincers, still knitting | The Loom | Get far apart until the wool snaps | The wool between you cuts everything. Fly round her and tie her up |
+| His Majesty the Woodlouse | The Royal Dance Floor | Shoot from the gold lanes | The dance floor from above. Shoot from the gold tiles. White is next, red burns |
+| Madame Brie, past her date | The Cheese Cellar | Shoot the pieces before they climb out | The cheese rises. Shoot her holes to let it out |
+| Lucky Lou, never pays | Three Reels | One reel per valley. Your bullet stops it | The screen is the machine. Fly onto the gold buttons to stop the reels. Two alike opens him, three is the jackpot |
+| Sandra 3000, paper jam | The Copy Room | Follow the original when she shuffles | She copies you. The copies do what you did a moment ago. Shoot them, or let them hit her |
+| Jack, too big for his box | Inside the Box | Eight clicks, then he pops out. Leap, then shoot | You are in the box. He comes out of the red wall, and the box shrinks |
+| Big Bertha, spin cycle | The Drum | When the door opens, dive in | You are in the drum. It spins you to the wall. When the door opens, dive into the middle |
+| Floppy Phil, 1.44 MB of rage | Track Zero | Shoot through the green gap in his firewall | He erases the screen, square by square. Hit him and shoot the disks to get it back |
+
+On the trench, while a boss is shut, bullets bounce off and big blows only do a third of their damage. The yellow line under the name always tells you what to do. When it turns green, shoot. A fight that drags on gets easier.
 
 ### The wheel
 

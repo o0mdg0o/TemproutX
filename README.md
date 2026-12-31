@@ -7,7 +7,7 @@
   <a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/button-trailer.svg" alt="Watch the trailer" width="400"></a>
   <a href="GUIDE.md"><img src="docs/media/button-guide.svg" alt="Read the field guide" width="400"></a>
   <a href="https://ko-fi.com/o0mdg0o"><img src="docs/media/button-kofi.svg" alt="Support me on Ko-fi" width="400"></a>
-  <br><sub>Windows 10 or 11, 220 MB, version 1.54.0</sub>
+  <br><sub>Windows 10 or 11, 220 MB, version 1.55.0</sub>
 </p>
 
 <p align="center"><a href="https://youtu.be/deah7bSGf0I"><img src="docs/media/preview.webp" alt="A few seconds of TemproutX in motion" width="100%"></a></p>
@@ -78,9 +78,11 @@ There are 49 capsules, including goats that bleat when they leave and scream whe
 
 ## Bosses with problems
 
-Twelve bosses, twelve arenas, twelve records and twelve ways to win. Bullets bounce off a shut boss, and the line under its name tells you how to open it. Break Gary's lamp and fight him with the lights on. Pull Granny's wool until it snaps. Dive head first into Big Bertha.
+Twelve bosses, twelve arenas, twelve records and twelve ways to win. Bullets bounce off a shut boss, and the line under its name tells you how to open it. Break Gary's lamp and fight him with the lights on. Tie Granny up in her own wool. Dive head first into Big Bertha.
 
-<img src="docs/media/bosses.jpg" alt="Six zone bosses" width="100%">
+Fifteen seconds into the fight, a zone boss tears the trench out. The rest is all over the screen, with the same buttons.
+
+<img src="docs/media/open-1.jpg" alt="Six zone bosses without the trench" width="100%">
 
 <img src="docs/media/bosses-2.jpg" alt="Madame Brie, Lucky Lou, Sandra 3000, Jack, Big Bertha and Floppy Phil" width="100%">
 
