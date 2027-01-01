@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.55.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.56.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -448,7 +448,9 @@ Two capsules in a row are never both traps. Boss fights have none, and an extra 
 
 ## Small games
 
-Two small games come up in every zone, after stops 5 and 14. Three bonus tokens open an extra one. Party plays all fourteen in a row.
+Two small games come up in every zone, after stops 5 and 14. Three bonus tokens open an extra one. Party plays all fourteen in a row, in a new order every time.
+
+Which one comes up is drawn at random, here and for the arcade, the other games and the event after a zone boss. Nothing comes back before the whole list has been played, and a new game starts with what you have not seen for the longest time.
 
 Every small game, arcade cabinet and other world has its own place and its own tune, which gets heavier as the clock runs down. The screen only shows the clock, the goal and, in a duel, who is ahead.
 
@@ -486,7 +488,7 @@ The loser gets 2 pearls. A draw pays 4 each.
 
 ## The arcade
 
-Ten cabinets in the spirit of the early eighties, played by our own cast. Two come up in every zone, after stops 9 and 18. **Arcade** in the menu plays all ten in a row. Fire shoots, jumps, flaps or thrusts, depending on the cabinet.
+Ten cabinets in the spirit of the early eighties, played by our own cast. Two come up in every zone, after stops 9 and 18. **Arcade** in the menu plays all ten in a row, shuffled. Fire shoots, jumps, flaps or thrusts, depending on the cabinet.
 
 ![The ten cabinets](docs/media/arcade.jpg)
 
@@ -505,7 +507,7 @@ Ten cabinets in the spirit of the early eighties, played by our own cast. Two co
 
 ## Twelve other games
 
-After stops 1, 12 and 20 of every zone, the trench swings away and you play something else entirely. Each zone has its own three, so four zones show you all twelve. **Channel hop** in the menu plays all twelve in a row. Everything that matters fits on any screen, from 4:3 to 32:9.
+After stops 1, 12 and 20 of every zone, the trench swings away and you play something else entirely. Three are drawn for every zone, so four zones show you all twelve. **Channel hop** in the menu plays all twelve in a row, shuffled. Everything that matters fits on any screen, from 4:3 to 32:9.
 
 ![The twelve other games](docs/media/worlds.jpg)
 
@@ -815,7 +817,7 @@ Otto the octopus opens after every gatecrasher and every zone boss. Pearls come 
 
 ### The race and the chase
 
-After a zone boss you get a race, the whale, the chase or a Slipstream, in turn.
+After a zone boss you get a race, the whale, the chase or a Slipstream, drawn at random. All four come by before one returns.
 
 - **The race:** 21 seconds. Leap the walls, ride the green arrows and collect pearls. The winner gets 6 pearls and a crown, the loser 3. If neither of you hits a wall, you win a life.
 - **The chase:** Dustin the vacuum comes after you. Shots push him back. Leap when a lane glows.
