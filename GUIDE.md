@@ -6,7 +6,7 @@
 
 ## The game in one minute
 
-Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.56.0.
+Two ships share the rim of a glowing trench and shoot everything that climbs out of it. MDG flies the orange ray, LAK flies the cyan-green squid. This guide covers version 1.57.0.
 
 A zone is 22 stops: ten levels, a gatecrasher, ten more levels, then the zone boss in an arena of its own. There are twelve zones, each with its own creatures and records. After that, the game builds deeper ones for as long as you last.
 
@@ -44,7 +44,7 @@ The screen stays almost empty on purpose. What does not change does not show; wh
 
 ## Controls
 
-Your gun fires by itself. Your job is to move, dodge, leap and pick the right moment.
+Your gun fires by itself, but it only reaches halfway down the trench and hits hardest right in front of you. Your job is to let them come, then leap, dive, dodge and pick the right moment.
 
 | Action | MDG keyboard | LAK keyboard | Xbox controller |
 | --- | --- | --- | --- |
@@ -61,9 +61,14 @@ Your gun fires by itself. Your job is to move, dodge, leap and pick the right mo
 
 ### What the moves do
 
-- **Dive:** you corkscrew to the bottom and back through everything, untouchable. Do it together for a twin dive.
-- **Leap back:** you flip off the rim, spray five lanes from the air and crush what is under the landing.
-- **Sonar:** in co-op it wipes the trench. Kills recharge it. Fired together, two sonars make a tsunami.
+- **Dive:** you corkscrew to the bottom and back, untouchable, and you steer the whole way. Hit three creatures and you go down again, up to seven times. Leap to get out where you are. Do it together for a twin dive.
+- **Leap back:** you flip off the rim and crush what is under the landing. In co-op, landing on a creature makes you bounce. Point at the next one and keep going. In a duel, you spray five lanes from the air instead.
+- **Sonar:** in co-op it wipes the trench. Kills recharge it, and close ones about three times faster than far ones. Fired together, two sonars make a tsunami.
+- **Up close:** the nearer a creature dies, the bigger the blast around it.
+- **Near miss:** move away at the very last moment and your gun goes wild for four beats.
+- **Crossing:** fly past each other at full speed and everything between you is cut.
+- **Steel plates and drums:** bullets bounce off both. Dive to take a blue plate from behind, leap on a yellow drum. The drum throws you higher.
+- **The chain:** it speeds up your ship, your gun and the music. One hit and it all falls back.
 - **Nuke:** it wipes the trench and takes a quarter off any boss. You start with one each and can hold three.
 - **Shot on the beat:** press fire when the outer ring touches your ship. The shot is bigger, goes through everything and hits harder.
 - **Side by side:** stand next to each other and your shots fuse into wider ones with double damage.
